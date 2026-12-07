@@ -3,14 +3,14 @@ layout: default
 title: Arxiv论文总结报告
 ---
 
-[查看所有摘要归档](archive.md) | 更新日期: 2026-12-04
+[查看所有摘要归档](archive.md) | 更新日期: 2026-12-07
 
 # Arxiv论文总结报告
 
 ## 基本信息
-- 生成时间：2026-12-04 12:01:31
+- 生成时间：2026-12-07 12:02:23
 - 使用模型：gemini-2.5-flash
-- 论文数量：75 篇
+- 论文数量：109 篇
 
 ---
 
@@ -18,530 +18,762 @@ title: Arxiv论文总结报告
 
 ---
 
-### [Superconductivity in reduced-thickness V$\_3$Si films on silicon-on-insulator substrates](http://arxiv.org/abs/2612.05494v1)
-- **作者:** Elica Anne Heredia, Yin-Ju Chen, Ru-Ying Hung, Yu-Ting Hung, Yao-Jen Lee, Shao-Pin Chiu, Sheng-Shiuan Yeh
-- **研究目的:** 评估减薄后的绝缘体上硅 (SOI) 基底上 $V\_3Si$ 薄膜的超导性能，以探讨其在硅基超导器件集成中的应用潜力。
-- **主要发现:** 减薄后的 $V\_3Si$ 薄膜仍能保持良好的超导性能，在 $\sim22$ 和 $37\,\mathrm{nm}$ 厚度下其临界温度 $T\_{\mathrm{c}}$ 约为 $11$--$13\,\mathrm{K}$，上临界场 $H\_{\mathrm{c2}}(0)$ 约为 $18$--$20\,\mathrm{T}$，表明其在降低厚度后仍处于深II类超导状态。
+### [Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data](http://arxiv.org/abs/2612.07499v1)
+- **作者:** Daniel Khaykelson, Mathias Nero, Tom Willhammar
+- **研究目的:** 开发一种自监督去噪网络，以便在极低电子剂量下利用四维扫描透射电子显微镜（4D-STEM）准确解析植物细胞壁中纳米级纤维素的组织结构。
+- **主要发现:** 该方法成功从单张衍射图样中解析出具有不同取向的纤维素微纤丝层之间的边界及重叠区域，为研究极具束流敏感性的材料开辟了新途径。
 
 ---
 
-### [Biexciton binding energies and exciton-exciton interaction strengths in Transition-Metal Dichalcogenide Monolayers](http://arxiv.org/abs/2612.05474v1)
-- **作者:** Max Wegerhoff, Stefan Linden, Andrea Bergschneider
-- **研究目的:** 利用飞秒泵浦-探测光谱学测量过渡金属硫属化物单层中的激子相互作用，以补充完整的双激子结合能和激子-激子相互作用数据集。
-- **主要发现:** 成功测定了 $WS\_2$ 和 $MoS\_2$ 单层中的 $1s$-$1s$ 与 $2s$-$2s$ 双激子结合能及排斥性相互作用强度，为基准测试多体理论及设计范德华异质结构中的激子相互作用提供了完整数据。
+### [Gate-based Majorana braiding: Quantum simulation and top-transmon proposal](http://arxiv.org/abs/2612.07481v1)
+- **作者:** Stefan Schmitz, Kevin Lively, Maike Drieb-Schön, Tim Bode, Benedikt Fauseweh, Dmitry Bagrets
+- **研究目的:** 在量子处理器上通过Trotter化模拟基于T形结耦合的马约拉纳编织协议，并探讨其在拓扑马约拉纳超导量子比特（top-transmon）架构中的实现可行性。
+- **主要发现:** 研究表明结合误差缓解技术可以有效恢复实验保真度，证明了在现实条件下利用该门基编织协议观测马约拉纳编织统计是可行的。
 
 ---
 
-### [Magnetostriction of Gd$\_3$Ru$\_4$Al$\_{12}$: indication of skyrmion phases by lattice effects](http://arxiv.org/abs/2612.05458v1)
-- **作者:** Justus Grumbach, Amol Deshmukh, Max Hirschberger, Rinsuke Yamada, Mathias Doerr, Martin Rotter
-- **研究目的:** 通过电容膨胀法研究六方金属间化合物 $Gd\_3Ru\_4Al\_{12}$ 的各向异性热膨胀和磁致伸缩，揭示晶格与磁性之间的耦合及其对斯格明子相的影响。
-- **主要发现:** 在磁场沿 $c$ 方向应用时识别出了与斯格明子晶格相对应的晶格异常和体积膨胀，并通过平均场模拟证明了远邻耦合和经典偶极-偶极相互作用对稳定该材料中纳米级斯格明子结构的关键作用。
+### [High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics](http://arxiv.org/abs/2612.07473v1)
+- **作者:** Qi-Dong Hao, Hao Wang, Hong-Xing Song, Xiang-Rong Chen, Hua Y. Geng
+- **研究目的:** 系统探究在 $0\text{--}300\text{ GPa}$ 压力范围内 $\text{Be-Fe}$ 金属间化合物的结构稳定性、热力学性质以及力学行为。
+- **主要发现:** 发现了丰富的压力依赖相图，证实铁的掺入在保持铍的良好热学特性的同时显著增强了材料的机械刚度和抗体积极端压缩能力。
 
 ---
 
-### [Activated Cellulose-Enabled Multilayer Fluorinated Polyimide Film for High-Temperature Energy Storage](http://arxiv.org/abs/2612.05456v1)
-- **作者:** Yao Su, Xin Yang, Yongbo Fan, Weijia Wang, Huiqing Fan
-- **研究目的:** 开发一种基于纤维素和氟化聚酰亚胺的功能性三层薄膜，以同时改善介电极化和高场绝缘性能，从而实现高温下的高效电容储能。
-- **主要发现:** 优化的三层薄膜在 $200\,\mathrm{^{\circ}C}$ 下表现出 $4.53\,\mathrm{J\,cm^{-3}}$ 的放电能量密度，且在 $100\,\mathrm{Hz}$ 下的充放电效率超过 $90\%$。
+### [Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential](http://arxiv.org/abs/2612.07458v1)
+- **作者:** Sunghyun Yoon, Juhwan Noh, Yongchul G. Chung
+- **研究目的:** 开发一种包含骨架电荷及孔隙静电势信息的电荷感知多模态神经网络（CMoNet），以准确预测金属有机框架（MOF）的疏水性。
+- **主要发现:** CMoNet 在预测 $\log\_{10} K\_\mathrm{H}$ 分类任务中取得了高达 0.88 的 ROC-AUC，证明了引入显式静电势网格和原子电荷能显著提升深度学习模型对 MOF 疏水性的预测能力。
 
 ---
 
-### [Microstructure-Engineered High-Energy Cathode Materials from Earth-Abundant Metals](http://arxiv.org/abs/2612.05451v1)
-- **作者:** Maciej Moździerz, Tara P. Mishra, Tucker Holstun, Gi-Hyeok Lee, Shilong Wang, Zhuohan Li, Eunryeol Lee, Livia P. Matte, Stephanie M. Ribet, Colin Ophus, Lu Ma, Otavio J. Marques, Johanna Nelson Weker, Wanli Yang, Gerbrand Ceder
-- **研究目的:** 通过引入可移动的 $Mn^{3+}$ 和 $Cr^{3+}$ 离子在富锂/锰层状氧化物中利用电化学协议原位构筑复杂的高性能微观结构，以开发基于地表丰富金属的高能量正极材料。
-- **主要发现:** 原始层状材料转化为包含尖晶石有序局域梯度的无序层状基质纳米结构（SLX），在消除电压衰减的同时提供了高达 $843\,\mathrm{Wh/kg}$ 的初始能量密度，且在 100 次循环后保持率大于 $75\%$。
+### [All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling](http://arxiv.org/abs/2612.07449v1)
+- **作者:** Noah D. Johnson, Vatsal K. Bandaru, Seong Woo Oh, Shize Che, Mridul Pushp, Jonathan M. Hess, Giovanni A. Oakes, David J. Ibberson, Keith Muir, April Carniol, Sofie Beyne, Yosuke Shimura, Danny Wan, Julien Jussot, Stefan Kubicek, Kristiaan De Greve, M. Fernando Gonzalez-Zalba, Ross C. C. Leon, John J. L. Morton, Anthony J. Sigillito
+- **研究目的:** 探索仅利用硅-氧化物界面处微弱的内禀自旋-轨道耦合，通过定义量子点的栅极来实现硅 MOS 量子比特阵列的全电学量子控制。
+- **主要发现:** 在 300 毫米晶圆线上成功实现了阵列中所有四个量子比特的全电学驱动，单比特门保真度高达 99.53%，且无需任何额外结构或控制线。
 
 ---
 
-### [Combined surface-potential mapping and photocurrent microscopy with finite-element simulations reveal key electronic properties of CdS nanowires](http://arxiv.org/abs/2612.05423v1)
-- **作者:** Carlo Höhmann, Moritz Wehrmeister, Daniel Lengle, Christian Strelow, Alf Mews, Tobias Kipp
-- **研究目的:** 结合开尔文探针力显微镜、光电流显微镜与有限元建模，提取单根 $CdS$ 纳米线器件的本征电荷输运参数。
-- **主要发现:** 分析表明纳米线中仅有一小部分施主电子保持可运动性，空穴输运可忽略且复合微弱，该方法为纳米半导体器件中的电荷输运和复合研究提供了一个定量框架。
+### [Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks](http://arxiv.org/abs/2612.07433v1)
+- **作者:** Sumea Klokic, Peter E. Hartmann, Eleonora Afanasenko, Benedetta Marmiroli, Philipp Materna, Benedikt E. Hörfarter, Thomas Hofer, Alexandr Petrov, Johannes Hoja, Heinz Amenitsch
+- **研究目的:** 阐明柔性金属有机框架（MOF）中大尺寸、刺激响应型客体分子诱导结构相变的微观机制。
+- **主要发现:** 通过结合实验与模拟，揭示了由受限偶氮苯的协同重排（集体分子排序）驱动的两步相变路径，从而能够预测和控制刺激依赖的 MOF 相态。
 
 ---
 
-### [Frequency-selective spreading and breaking of a confined Ising string](http://arxiv.org/abs/2612.05474v1) (注: 对应原文标题 Frequency-selective spreading and breaking of a confined Ising string)
-- **作者:** Tanoy Kanti Konar, Jakub Zakrzewski
-- **研究目的:** 研究在一维铁磁伊辛链中受周期调制纵向场和弱横向场影响的受限弦的非平衡动力学演化。
-- **主要发现:** 驱动频率能够控制弦在朗道-齐纳跃迁、光子辅助弦断裂以及光子辅助扩散三种不同机制之间的演化，并且在高频区域可以通过周期平均有效伊辛哈密顿量抑制弦断裂。
+### [InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](http://arxiv.org/abs/2612.07421v1)
+- **作者:** Xin-De Wang, Ze-Feng Gao, Zhong-Yi Lu
+- **研究目的:** 开发一个开源的 Python 工具包（InvDesTool），以简化基于成分的无机晶体结构预测和从头生成过程。
+- **主要发现:** 通过集成多个预训练生成器后端，该工具包成功实现了对二氧化钛多晶型、特定晶胞大小的从头生成及压力条件下的结构逆向设计。
 
 ---
 
-### [Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy](http://arxiv.org/abs/2612.05372v1)
-- **作者:** Xinyi Wu, Xiao Liu, Martin Head-Gordon, Lixue Cheng, Zhilong Song
-- **研究目的:** 开发一种基于耦合簇理论精度的高效原子间势模型 (PARC)，以解决准确预测化学反应中动力学和反应路径选择性的计算瓶颈问题。
-- **主要发现:** PARC 模型在保持极高计算速度的同时，能够将势垒和反应能量的平均绝对误差分别降至 $1\,\mathrm{kcal/mol}$ 和 $0.3\,\mathrm{kcal/mol}$ 以下，并在对未参与训练体系的测试中正确对 $97\%$ 的竞争反应路径对进行排序。
+### [Hyperfine-mediated electronic readout of the $^{229}$Th isomer in a solid-state nuclear clock](http://arxiv.org/abs/2612.07405v1)
+- **作者:** Lino M. C. Pereira
+- **研究目的:** 提出并评估一种通过固态顺磁缺陷的超精细相互作用来电子学探测 $^{229}\text{Th}$ 核同质异能态的新机制，服务于固态核钟的研制。
+- **主要发现:** 证明了利用电子顺磁共振（EPR）或光学探测磁共振（ODMR）可以区分核基态与同质异能态不同的自旋和磁矩，从而为固态核同质异能态的非破坏性电子读出提供了理论依据。
 
 ---
 
-### [A broadband superconducting rectenna based on nonreciprocal transport in infinite-layer nickelates](http://arxiv.org/abs/2612.05350v1)
-- **作者:** Yuda Zhang, Xiaofang Fu, Jinwen Guo, Xu Han, Junlong Wu, Qiang Ma, Xiangyu Cao, Yingming Xie, Enze Zhang, Liang Qiao, Faxian Xiu
-- **研究目的:** 探索无限层镍酸盐薄膜中的非易易超导输运特性，并开发基于此特性的宽带超导整流天线。
-- **主要发现:** 在 $Nd\_{0.8}Sr\_{0.2}NiO\_2$ 薄膜器件中观察到了明显的非互易超导输运和谐波响应，成功实现了能够将微波激发转换为直流电压、工作频率高达 $34.6\,\mathrm{GHz}$ 的宽带超导整流天线。
+### [Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving](http://arxiv.org/abs/2612.07350v1)
+- **作者:** Wei-Zhu Liao, Ao-Ran Li, Zhen-Zhen Kong, Rong-Long Ma, Ning Chu, Jia-Lu Wang, Sheng-Kai Zhu, Chu Wang, Yi-Fan Lu, Yi Jin, Gui-Lei Wang, Gang Cao, Hai-Ou Li, Guo-Ping Guo
+- **研究目的:** 提出一种频率调制级联连续驱动（FM-CCD）方案，旨在克服半导体量子点中电荷噪声的影响，实现高保真度且鲁棒的自旋量子比特控制。
+- **主要发现:** 实验表明该技术将去相干时间 $T\_2^*$ 显著延长至 $90.7\text{ }\mu\text{s}$，并将 $X\_{\pi/2}$ 和 $Y\_{\pi/2}$ 单比特门的保真度分别提升至 99.96% 和 99.95%。
 
 ---
 
-### [Overcoming the tradeoff between time-resolution and reliability in local structure determination](http://arxiv.org/abs/2612.05344v1)
-- **作者:** Rana Hossain, Koji Ohara, Koki Muraoka, Satoshi Hiroi, Maxence Vigier, Michael J. Pitcher, Akira Miura
-- **研究目的:** 提出一种基于物理的分析方法，以克服原子对分布函数 (PDF) 分析中时间分辨率与测量可靠性之间的权衡，从而实现可靠的快速局域结构测定。
-- **主要发现:** 通过强制满足结构因子的渐近极限，该方法成功补偿了快速总散射测量中的残余误差，解决了 $Y\_3Al\_5O\_{12}$ (YAG) 和 $Ag\_2S$ 局域结构中的矛盾结论。
+### [Collective excitations in noninteracting and degenerate 1-3D electron gas under isotropic scattering](http://arxiv.org/abs/2612.07342v1)
+- **作者:** M. V. Cheremisin, A. P. Dmitriev
+- **研究目的:** 在假设载流子散射各向同性的前提下，自洽求解任意维度下非相互作用简并电子气的玻尔兹曼方程，研究其集体激发谱。
+- **主要发现:** 求出了任意频率、波长及动量弛豫时间下的集体激发谱，并揭示了随频率增加从麦克斯韦型弛豫模向集体激发再到准粒子模的连续转变过程。
 
 ---
 
-### [Hybrid Site-Bond Magnetism in the Two-Dimensional Hubbard model](http://arxiv.org/abs/2612.05343v1)
-- **作者:** Zhao Liu, Jia Wang, Hui Hu, Xia-Ji Liu
-- **研究目的:** 通过开发形状因子解析敏感度框架，揭示弱相互作用二维费米-哈伯德模型中的混合磁性。
-- **主要发现:** 在无相互作用极限下，系统的主导低温静态模态是由格点自旋密度和自旋键分量共同组成的不可约混合自旋密度波 (IHSDW)，其中自旋键分量占据主导地位。
+### [On the Maxwell charge relaxation in conductive 3D(2D) media](http://arxiv.org/abs/2612.07337v1)
+- **作者:** M. V. Cheremisin, A. P. Dmitriev
+- **研究目的:** 深入研究广泛导电系统中非平衡电荷的弛豫机制及动力学行为。
+- **主要发现:** 证明了在低电导率下以扩散加速的麦克斯韦弛豫为主，而在高密度或低耗散的三维/二维载流子系统中，电荷弛豫只能通过等离激元激发的阻尼来实现。
 
 ---
 
-### [Resonant terahertz absorption in a lateral AlGaAs/GaAs plasmonic crystal at temperatures up to 200 K](http://arxiv.org/abs/2612.05333v1)
-- **作者:** P. A. Bushuykin, M. A. Fadeev, A. A. Yantser, V. V. Belkov, V. Yu. Kachorovskii, V. M. Muravev, G. S. Sokolovskii, A. S. Astrakhantseva, I. V. Gorbenko, P. A. Gusikhin, S. M. Makarovskaya, S. O. Potashin, A. A. Grachev, O. M. Litovchenko, S. V. Morozov
-- **研究目的:** 研究栅极调控的 $AlGaAs/GaAs$ 侧向等离激元晶体 (LPC) 在高达 $200\,\mathrm{K}$ 温度下的太赫兹透射光谱，验证其共振特性的温度稳定性。
-- **主要发现:** 实验表明该 LPC 的高阶等离激元模态能够一直持续到 $200\,\mathrm{K}$（远高于液氮温度），共振频率与简单的克勒尼希-彭尼模型高度吻合。
+### [Lifshitz shifting in the chirality-resolved phason spectra of a helical valence-bond phase](http://arxiv.org/abs/2612.07330v1)
+- **作者:** Zhi-Yao Ning, Jun Takahashi, Naoki Kawashima
+- **研究目的:** 研究螺旋价键相中键单态序参量的低能集体激发（手性声子模），并建立微观单态算符与相位涨落之间的耦合关系。
+- **主要发现:** 发现了受 Lifshitz 不变量移动的共轭手性解析声子支，证实了所有相电荷下无质量声子的传播，并通过量子转子模型成功捕捉了均匀相位滑动。
 
 ---
 
-### [Mapping the rich exciton landscape in the layered BiI$\_3$: Bright, Dark, and Defect-Bound States](http://arxiv.org/abs/2612.05300v1)
-- **作者:** Valentina Gosetti, Halyna Okrepka, Lorenzo Franzini, Selene Mor, Matteo Cossetto, Jorge Cervantes-Villanueva, Fulvio Paleari, Davide Sangalli, Alejandro Molina-Sánchez, Simon Mellaerts, Jin Won Seo, Masaru Kuno, Stefania Pagliara
-- **研究目的:** 联合实验与理论手段研究层状半导体三碘化铋 ($BiI\_3$) 中的激子响应，以在光谱重叠区域区分本征亮/暗激子与缺陷束缚激子。
-- **主要发现:** 成功识别并区分了 $BiI\_3$ 中的本征激子态与缺陷束缚激子态，阐明了暗激子和点缺陷作为长寿命载流子储库的竞争角色。
+### [Mechanical Properties and Lattice Thermal Conductivity of $\mathrm{UO\_2}$ from First Principles: An Optimized Exchange-Correlation Functional Approach Without Hubbard Correction](http://arxiv.org/abs/2612.07295v1)
+- **作者:** Mahmoud Payami, Samira Sheykhi
+- **研究目的:** 开发一种无需经验性 Hubbard 修正（$\text{DFT}+U$）的高效优化交换关联泛函，用于从第一性原理准确预测二氧化铀（$\mathrm{UO\_2}$）的力学与热输运性质。
+- **主要发现:** 该无参数泛函成功复现了 $\mathrm{UO\_2}$ 的基态结构和弹性常数，结合声子玻尔兹曼方程及非解析修正（NAC），准确计算出了符合实验规律的晶格热导率及 $1/T$ 绝热衰减行为。
 
 ---
 
-### [Angular Interplay between Superconducting Ordering and Nonreciprocity Revealed by Angle-Resolved Spectroscopy in Nickelates](http://arxiv.org/abs/2612.05291v1)
-- **作者:** Minyi Xu, Junlong Wu, Yitian Guo, Xiaofang Fu, Ke Zhang, Huaqian Leng, Peng Li, Jiangping Hu, Liang Qiao
-- **研究目的:** 利用连续角分辨非互易光谱学研究无盖层欧掺杂镍酸盐微器件中的零场超导非互易性，揭示相位一致性和配对鲁棒性对非互易角结构的调控机制。
-- **主要发现:** 明确了低电流下的双重包络和高电流下的四重包络分别对应于相位刚度和配对鲁棒性的各向异性，建立了超导非互易性与超导阶参数之间的直接对应关系。
+### [Towards frictionless molecular transport in narrow nanotubes](http://arxiv.org/abs/2612.07280v1)
+- **作者:** Alberto Ambrosetti, Pier Luigi Silvestrelli, Luca Salasnich
+- **研究目的:** 探索在零温下小而弱相互作用粒子通过狭窄碳纳米管时实现无摩擦量子输运（超流）的机制。
+- **主要发现:** 证明了在临界速度 $v\_\mathrm{c}$ 以下，即使存在波纹界面势，理想碳纳米管中也能实现完全的量子超流，并在超临界速度下观察到了部分超流及量子机械摩擦抑制现象。
 
 ---
 
-### [Micromechanical Modeling of Thermally Induced Residual Stresses in Sintered Nd-Fe-B Magnets](http://arxiv.org/abs/2612.05273v1)
-- **作者:** Oleksandr Hrushko, Inna Kyrytsya, Serhii Sukhorukov, Wilfried Hortschitz, Thomas Schrefl
-- **研究目的:** 通过有限元模型研究烧结 $Nd\_2Fe\_{12}B$ 多晶体系中由热引起的残余应力和应变及其对磁晶各向异性 (MA) 的影响。
-- **主要发现:** 模拟表明晶界相可导致最高绝对主弹性应变达到 $0.4\%$ 左右，并引起高达 $1\%$ 至 $5\%$（在氧化钕夹杂物情况下可达 $13\%$）的局域磁晶各向异性缩减。
+### [From Multiband Fermiology to Radiation Shielding: A Comprehensive Computational Investigation of \b{eta}Pd5 (\b{eta} = Ba, Ca, Sr) Kagome Compounds](http://arxiv.org/abs/2612.07277v1)
+- **作者:** Tanvir Khan, J. H. Abir, M. R. U. S. Shapon, Razia Marzia, S. H. Naqib
+- **研究目的:** 采用第一性原理计算全面系统地研究 $\text{CaPd}\_5$、$\text{SrPd}\_5$ 和 $\text{BaPd}\_5$ 三种 Kagome 化合物的结构、力学、电子、光学、热物理及辐射屏蔽性能。
+- **主要发现:** 证实了这三种化合物均具有良好的力学与动力学稳定性，表现出由 Pd 态主导的多带金属性及平带特征，其中 $\text{BaPd}\_5$ 表现出更优异的光子衰减及辐射屏蔽能力。
 
 ---
 
-### [Fabrication of NbTiN Thin Films by DC Magnetron Sputtering: Influence of Deposition Pressure on Microstructure, Defects, and Superconductivity](http://arxiv.org/abs/2612.05270v1)
-- **作者:** Bharath Reddy Lakki Reddy Venkata, Aleksandr Zubtsovskii, Sebastian Klug, Maciej Oskar Liedke, Eric Hirschmann, Andreas Wagner, Maik Butterling, Matteo Lazzari, Dorothea Fonnesu, Cristian Pira, Xin Jiang
-- **研究目的:** 研究反应直流磁控溅射 (DCMS) 中沉积压力对 $NbTiN$ 薄膜的微观结构、缺陷演化及超导性能的影响。
-- **主要发现:** 随着沉积压力的增加，薄膜会形成更大或更集中的空位型缺陷，这与超导转变温度 $T\_c$ 的下降呈直接反比关系，强调了缺陷控制对超导器件性能的重要性。
+### [Well-posedness of the geometric time-dependent Kohn-Sham equations on the torus](http://arxiv.org/abs/2612.07267v1)
+- **作者:** Asbjørn Bækgaard Lauritsen, Mathieu Lewin, Jakob Oldenburg
+- **研究目的:** 严格证明环面上几何含时 Kohn-Sham 方程组（一类表现出导数丢失及主符号退化的耦合准线性薛定谔方程组）的数学适定性。
+- **主要发现:** 通过结合 Nash-Moser 迭代格式处理导数丢失问题，并利用拓扑形变论证控制主符号的退化，成功证明了该方程组的适定性。
 
 ---
 
-### [Degenerate Parametric Amplification in a Superconducting Millimeter-Wave Nanowire Resonator](http://arxiv.org/abs/2612.05234v1)
-- **作者:** Mohammad Farhan Rawnak, Debadri Das, Kevin Multani, Amir H. Safavi-Naeini, Emilio Nanni
-- **研究目的:** 开发工作在毫米波频段（约 $91\,\mathrm{GHz}$）的超导纳米线动感电感参量放大器 (NKIPA)，以将超导量子测量扩展到传统微波频段之外。
-- **主要发现:** 通过激活四波混频获得了接近 $18\,\mathrm{dB}$ 的无相位灵敏度增益，并在简并配置下观察到了相敏放大和去放大效应，证实了动感电感非线性作为 W 波段谐振参量放大有效途径的可行性。
+### [Probing three-dimensional magnetic configurations in a chiral nanostructure with scanning probe microscopy](http://arxiv.org/abs/2612.07218v1)
+- **作者:** Pamela Morales-Fernández, Hayden Jeffrey Binger, Sandra Ruiz-Gómez, Jorge Marqués-Marchán, Iason Konstantinos-Douveas, Robert Kraft, Markus König, Nubia Caroca-Canales, Dieter Suess, Uri Vool, Claas Abert, Amalio Fernández-Pacheco, Claire Donnelly
+- **研究目的:** 利用基于实验室的扫描探针显微镜（磁力显微镜和氮空位磁力测定法）探测双螺旋手性三维纳米结构中的复杂磁结构与稳定性。
+- **主要发现:** 成功绘制了螺旋表面的杂散场以识别单畴态，观察到了由磁静力学约束的“锁定磁畴壁”及其拓扑杂散场，并揭示了高度各向异性的三维磁化率。
 
 ---
 
-### [Hidden SO(3) Symmetry Linking Loop-Current and Pair-Density-Wave Orders on the Kagome Lattice](http://arxiv.org/abs/2612.05212v1)
-- **作者:** Xilin Feng, Kun Jiang, Jiangping Hu
-- **研究目的:** 证明微观双轨道模型中的精确赝自旋 $SU(2)$ 对称性在 kagome 晶格上衍生出一个隐藏的 $SO(3)$ 对称性，该对称性将环流 (LC) 序和配对密度波 (PDW) 序统一起来。
-- **主要发现:** 在 $2\times2$ 态的三个序矢量处，LC 序和轨道间 PDW 序的分量构成一个 $SO(3)$ 矢量，其对应的非零行列式要求 LC 序与手性 PDW 序在有限温度下共存，并在涡旋中产生 LC 斯格明子荷。
+### [Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model](http://arxiv.org/abs/2612.07215v1)
+- **作者:** Janik Kreit, Dominic Schuh, Lena Funcke
+- **研究目的:** 构建一种融合底层作用量对称性的自回归神经网络，用于高效求解低温掺杂 Hubbard 模型。
+- **主要发现:** 虽然引入对称性将训练步数的标度显著改善为 $\mathcal{O}(N\_x^{1.73(4)})$，但研究发现有效样本大小在低温下随网络参数数量呈饱和趋势，这是实现更大规模模拟的主要障碍。
 
 ---
 
-### [The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications](http://arxiv.org/abs/2612.05139v1)
-- **作者:** Smita Chaturvedi, Shivshankar Jokare, Shruti Kharadkar
-- **研究目的:** 全面综述过渡金属氧化物 (TMO) 在压电和摩擦电纳米发电机（PENG 和 TENG）领域的材料选择、工作机制及应用进展。
-- **主要发现:** 总结了各类 TMO 系统的跨领域工程策略、工作机制与性能指标，并展望了其在可穿戴健康监测、自驱动传感和耐腐蚀保护等应用中的未来发展方向。
+### [Periodic Driving with Periodic Dissipation: Signatures of Floquet Exceptional Points in ARPES Spectra](http://arxiv.org/abs/2612.07196v1)
+- **作者:** Zhenlin Zhang, Enrico Perfetto, Gianluca Stefanucci
+- **研究目的:** 研究周期性驱动与耗散系统中弗洛凯奇异点（EPs）在角分辨光电子能谱（ARPES）中的光谱特征。
+- **主要发现:** 证明了凭峰值计数无法唯一确定奇异点，准确识别 EPs 需要分析动量和能带分辨的光电子能谱线型、线宽以及粒子布居效应。
 
 ---
 
-### [Fast Exact Local-Quench Dynamics via Toeplitz Principal Minors](http://arxiv.org/abs/2612.04961v1)
-- **作者:** Minsu Park, Eun-Gook Moon
-- **研究目的:** 揭示高斯局域猝灭动力学精确行列式表示中的隐藏主子式结构，从而开发一种高效计算实时响应的新算法。
-- **主要发现:** 通过将时间域区块列文森递归应用于此嵌套托普利茨结构，在单次扫描中生成了整个时间轨迹，将计算复杂度显著降低，并在基准测试中实现了极长演化时间下高精度的动力学计算。
+### [Sublattice-resolved transport and tunable momentum-selective tunneling in antiferromagnetic Mn\(\_3\)Ge/BN/Mn\(\_3\)Ge junctions](http://arxiv.org/abs/2612.07171v1)
+- **作者:** Chenyue Wen, Chengyi Yang, Dapeng Zhu, Weisheng Zhao
+- **研究目的:** 探究无净磁矩的反铁磁 $\text{Mn}\_3\text{Ge}/\text{BN}/\text{Mn}\_3\text{Ge}$ 隧道结中的子晶格分辨输运及动量选择性隧穿特性。
+- **主要发现:** 发现通过 Ga 取代重塑透射谱可使隧穿磁阻最高达到约 201%，且传输表现出强烈的动量选择性，其源于 $120^\circ$ 锰磁织构及同/异子晶格通道间的不均衡分配。
 
 ---
 
-### [Spin-state engineering of ambient superoxide centers in cobalt acetylacetonate matrices](http://arxiv.org/abs/2612.04950v1)
-- **作者:** Robert\_eau D. Harris, Meghan A. Siebel, Kate Jeske, Rakhim R. Rakhimov (注: 原文拼写)
-- **研究目的:** 探索在固体醋酸钴基质中稳定捕获和隔离环境稳定超氧化物自旋的物理途径，以实现面向室温自旋电子学的局域分子自旋稳定化。
-- **主要发现:** 通过湿化学法和无溶剂机械化学氧化还原法成功在固体基质中捕获了超氧化物自旋，其中干法机械化学途径显著提高了自旋纯度，并在室温空气中无衰减地保存了近一年。
+### [SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design](http://arxiv.org/abs/2612.07165v1)
+- **作者:** Yang Zhang, Jiale Han
+- **研究目的:** 开发一个名为 SiliCatrix 的闭环计算框架，集成条件晶体生成、机器学习力场、密度泛函理论（DFT）反馈及科学智能体，用于硅酸钙类材料的相发现与定向掺杂设计。
+- **主要发现:** 经过多轮迭代探索，该框架丰富了低能候选结构并扩展了化学成分空间，在四元体系中成功识别出多个稳定相，同时大幅降低了机器学习力场的能量和力均方根误差。
 
 ---
 
-### [Superionic lithium-ion transport in the argyrodite Li6PS5Cl resembles a supercooled fluid](http://arxiv.org/abs/2612.04931v1)
-- **作者:** Andrey D. Poletayev, M. Saiful Islam, Benjamin J. Morgan
-- **研究目的:** 利用机器学习分子动力学模拟测试硫银锗矿型固态电解质 $Li\_6PS\_5Cl$ 中锂离子宏观输运机制。
-- **主要发现:** 模拟表明锂离子的输运激活能主要源于相关跳跃的抵消而非无记忆的独立跳跃，其驻留时间遵循类似于过冷流体中弛豫的拉伸指数分布，且 $Cl$ 笼比 $S$ 笼更有效地促进了离子输运。
+### [Charge and spin inconsistencies limit size extrapolation in machine-learned potentials](http://arxiv.org/abs/2612.07113v1)
+- **作者:** Jianrui Geng, Xiao-Ming Cao
+- **研究目的:** 评估并揭示当前主流机器学习原子间势（MLPs）在处理大系统尺寸外推时面临的电荷与自旋不一致性问题。
+- **主要发现:** 发现了现存多款机器学习势在加入远处中性分子时会出现高达数百 eV 的能量尺寸一致性违背，这源于模型对整数电荷处能量斜率不连续性的低估，并对分子间力和缺陷模拟造成了扭曲。
 
 ---
 
-### [Probing Fermi sea topology via superconductivity in the presence of Berry curvature](http://arxiv.org/abs/2612.04868v1)
-- **作者:** Fan Yang
-- **研究目的:** 研究当时间反演对称性破缺导致 Bloch 能带具有非零贝里曲率时，通过邻近效应引入超导态来探测费米海拓扑的方法。
-- **主要发现:** 证明了 $s$ 波超导体可引入一个拓扑超导相，其陈数与费米海的欧拉示性数相关，且约瑟夫森 $\pi$ 结中的贝里曲率可将安德列夫束缚态转变为非手性马约拉纳线。
+### [Triangular lattice critical points from categorical data](http://arxiv.org/abs/2612.07099v1)
+- **作者:** Rui Peng, Zhijun Yin, Ling-Yan Hung, Anran Jin, Kaixin Ji
+- **研究目的:** 将二维格点模型相变的预测方法从方格子推广至三角格子和蜂窝格子，利用范畴数据边界任意子凝聚研究临界点。
+- **主要发现:** 基于提出的“等距离准则”，精确恢复了 Potts 模型及其受限固相模型在三角和蜂窝格子上的铁磁相变流形，并对 Ashkin-Teller 相图中的 Ising 临界线给出了闭合形式的解析预测。
 
 ---
 
-### [Pressure-induced intrinsic electrical memory in the magnetic semimetal EuCd2P2](http://arxiv.org/abs/2612.04864v1)
-- **作者:** Anukriti Ghimire, Alexander C. Mark, Can Bakir, Ethan P. Shapera, Jacob Kjeldahl Jensen, Sudhaman R. Balguri, Mira B. Mahendru, Tushar Bhowmick, Eduardo H. T. Poldi, Kui Wang, Audrey Glende, Willis Holle, Mason Burden, Connor Poggemann, Ravhi Kumar, Curtis Kenney-Benson, Dean Smith, Luisa Whittaker-Brooks, Elbio Dagotto, Eva Zurek, Fazel Tafti, Russell J. Hemley, Shanti Deemyad
-- **研究目的:** 探究压力对磁性半金属单晶 $EuCd\_2P\_2$ 电学响应的影响，以检验单晶材料中是否存在本征历史依赖的电学记忆效应。
-- **主要发现:** 发现压力（$>4.5\,\mathrm{GPa}$）可在单晶 $EuCd\_2P\_2$ 中诱导产生稳健且可重复的电流-电压滞后回线，表明电子记忆效应可以设计并内禀存在于关联材料的竞争态动力学中。
+### [Extreme epsilon-near-zero compression rescues optical anisotropy in orthorhombic layered semiconductors from the extreme ultraviolet void](http://arxiv.org/abs/2612.07090v1) -> [Extreme epsilon-near-zero compression rescues optical anisotropy in orthorhombic layered semiconductors from the extreme ultraviolet void](http://arxiv.org/abs/2612.07091v1)
+- **作者:** Domenico Corona, Caterina Cocchi
+- **研究目的:** 澄清正交层状半导体在极紫外（XUV）光谱中光学各向异性看似崩溃的半个世纪之久的物理谜题。
+- **主要发现:** 证明了所谓的“各向同性化”是由极端的近零电容率（ENZ）压缩造成的错觉，方向记忆实际上存活于狭窄的 $\lesssim 100\text{ meV}$ ENZ 窗口内，由轨道杂化驱动。
 
 ---
 
-### [How Accurate Is the Semiclassical Expansion to First Order in Planck's Constant for the Energy Far from the Classical Limit?](http://arxiv.org/abs/2612.04856v1)
-- **作者:** Cody H. Woods, Griffin Barnett, John P. Perdew
-- **研究目的:** 研究在远离经典极限的情况下，一阶普朗克常数半经典基态能量展开式的准确性及其在电子密度体系中的表现。
-- **主要发现:** 比较表明，包含经典马德隆能和简谐零点能的半经典近似在包含低价和价电子密度的较宽区域内误差较小，且通过谐振模型缩放验证了该半经典近似在物理极限下的高度准确性。
+### [Electronically driven ultrafast polarization in charge-ordered ferroelectric YbFe$\_2$O$\_4$](http://arxiv.org/abs/2612.07065v1)
+- **作者:** Ryo Fukaya, Le Thi My Nguyen, Misato Nasu, Yuha Fujii, Hana Fujinaga, Tadahiko Ishikawa, Akihiro Sugisawa, Xiaopu Wang, Kosuke Fujiwara, Ali Asghar, Shunsuke Nozawa, Hironori Nakao, Taito Osaka, Noriaki Kida, Yuya Kubota, Tadashi Togashi, Makina Yabashi, Reiji Kumai, Shin-ichi Adachi, Tatsuo Fujii, Naoshi Ikeda, Yoichi Okimoto
+- **研究目的:** 探究电子铁电体电荷有序铁电材料 $\text{YbFe}\_2\text{O}\_4$ 中光诱导极化响应动力学，并厘清其与晶格动力学的时序关系。
+- **主要发现:** 发现二次谐波信号和电荷有序超晶格反射在 $\sim 100\text{ fs}$ 内迅速崩溃，而晶格畸变（声学应变波）则在 $\sim 15\text{ ps}$ 后才发展起来，确立了电子铁电体中初始极化响应由电子过程直接驱动且先于晶格动力学的层级机制。
 
 ---
 ---
 
-### [Probing the Quantum Nature of Inflation with a Superconducting-Circuit Analogue](http://arxiv.org/abs/2612.04815v1)
-- **作者:** Haruna Katayama, Tomohiro Fujita
-- **研究目的:** 提出一个基于超导电路的暴胀宇宙学模拟方案，以在可控的实验室环境中研究暴胀的量子动力学性质。
-- **主要发现:** 通过调制直流超导量子干涉仪（dc-SQUID）阵列的磁通量，在一维电路中成功复现了 $(3+1)$ 维暴胀的 Mukhanov-Sasaki 动力学及真空涨落的放大与压缩，并通过两端口微波正交测量验证了量子一致性关系。
+### [Ab initio calculations of the intrinsic anomalous Hall and Nernst conductivities for itinerant ferromagnets based on quasiparticle self-consistent $GW$ method](http://arxiv.org/abs/2612.07031v1)
+- **作者:** Harutaka Saito, Takao Kotani, Yoshio Miura, Masao Obata, Kazunori Sato
+- **研究目的:** 基于准粒子自洽 $GW$ 方法从第一性原理计算巡游铁磁体中本征反常霍尔电导率和能斯特电导率，以克服广义梯度近似 (GGA) 在费米能级附近能带拓扑描述上的不足。
+- **主要发现:** 准粒子自洽 $GW$ 方法修正了 $d$ 带位置和交换劈裂，重新分布了布里渊区中的贝里曲率，从而显著改善了 Fe、Co 及其合金等体系中本征反常霍尔和能斯特电导率计算结果与实验的符合程度。
 
 ---
 
-### [A reaction-rate criterion for the retention of metastable inorganic polymorphs](http://arxiv.org/abs/2612.04795v1)
-- **作者:** Haiwen Dai, Kedar Hippalgaonkar
-- **研究目的:** 建立一个结合热力学驱动力和动力学重排能的反应速率判据，以准确预测亚稳态无机多形体的环境保留性。
-- **主要发现:** 提出了基于 Marcus 势垒的一天寿命保留阈值边界，该边界在 $(X, Y)$ 平面内成功对 100 个测试多形体中的 99 个进行了正确分类，无需显式计算能垒即可快速预测亚稳态。
+### [Elliptic Integrable Models from Fusion Categories](http://arxiv.org/abs/2612.07029v1)
+- **作者:** Yuan Miao, Yanming Su, Masahito Yamazaki, Xingyang Yu, Yi Zhang
+- **研究目的:** 从融合范畴的数据出发，系统地构建椭圆可积格点模型并研究其代数结构。
+- **主要发现:** 基于 $\mathrm{Rep}(D\_8)$ 及其模范畴，成功构建了五类椭圆可积自旋链（包括自旋-$\frac{1}{2}$ XYZ链、伊辛之字链和完全各向异性的阿什金-泰勒模型），并证明了其投影算符满足与群及双特征标相关的耦合特姆利-利布代数。
 
 ---
 
-### [Quantum magneto-electric effect: Applying Spin-1 Maxwell Hamiltonian to Viscous Topological Materials](http://arxiv.org/abs/2612.04758v1)
-- **作者:** Todd Van Mechelen, Wenbo Sun, Zubin Jacob
-- **研究目的:** 研究空间非局域磁电响应如何在一维和二维磁电材料中诱导自旋-1 时间反演不变的拓扑电磁相。
-- **主要发现:** 揭示了被称为量子磁电效应（QMEE）的新拓扑电磁相，证明了磁电粘度引入的动量依赖有效光子质量可在不解除体简并的情况下打开拓扑能隙，并产生无质量的螺旋状自旋-1 边缘态。
+### [Simultaneous magnetic brightening and coupled magneto-valley dynamics of dark excitons and trions in monolayer WSe$\_2$: A unified theory](http://arxiv.org/abs/2612.07013v1)
+- **作者:** Qingxuan Wang, Wen Liu, Xue Li, Fanyao Qu, Jiyong Fu
+- **研究目的:** 建立一个统一的理论框架，用于描述单层 $\mathrm{WSe}\_2$ 中中性及带电暗激子和三激子在不同磁场几何构型下的磁增亮效应与耦合磁谷动力学。
+- **主要发现:** 理论模型成功解释了Voigt几何下中性暗激子和暗三激子的同时增亮现象，并揭示了倾斜磁场下由于单重态-三重态精细结构导致的亮/暗发射峰的圆偏振激发劈裂行为。
 
 ---
 
-### [Size and composition dependent structure of alloy nano-catalysts](http://arxiv.org/abs/2612.04710v1)
-- **作者:** Lorenzo Russotto, Cameron J. Owen, Laura Zichi, Kevin Rossi, Anders Johansson, Boris Kozinsky
-- **研究目的:** 研究 Ga-Pt 纳米催化剂的原子结构与其成分及尺寸之间的依赖关系，以阐明负载型液态金属溶液催化剂（SCALMS）的构效关系。
-- **主要发现:** 发现所有分析的尺寸和成分均表现出相同的径向成分分布（即富 Pt 的核心被富 Ga 的表面包覆），并通过尺寸效应展示了在远低于体相液相线的温度下维持单位点催化表面的可能性。
+### [Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusion](http://arxiv.org/abs/2612.06987v1)
+- **作者:** Mehrdad Zomorodiyan, Zhengtao Gan
+- **研究目的:** 利用多道多层热流体模型开发并验证用于预测激光粉末床熔融中未熔合孔隙和小孔孔隙的缺陷判据。
+- **主要发现:** 通过引入适当的粉末吸收率和深宽比判据，热流体模型预测的孔隙率与X射线计算机断层扫描（CT）测量结果高度吻合，多数条件下的预测值在其实验测量值的两倍误差范围内。
 
 ---
 
-### [Many-body symmetry protected bulk-boundary correspondences for Bosonic dynamical matrices](http://arxiv.org/abs/2612.04660v1)
-- **作者:** Alan Gardin, Emilio Cobanera, Giuseppe Carlo Tettamanzi
-- **研究目的:** 在不假设二次玻色哈密顿量动力学或热力学稳定性的前提下，基于多体对称性建立玻色子拓扑的体边界对应关系。
-- **主要发现:** 确立了由三种物理多体对称性定义的七个对称性类，发现在某些类中体边界对应关系与费米子不同，且可以通过 Pfaffian 或缠绕数来表征玻色零模和手征边界能带。
+### [Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics](http://arxiv.org/abs/2612.06976v1)
+- **作者:** Rakibul Islam Kanak, Zhengtao Gan
+- **研究目的:** 结合热流体模型与CALPHAD热力学方法，对异种金属焊接和增材制造过程中的宏观偏析及熔池混合行为进行建模。
+- **主要发现:** 研究表明铁质富集半岛的形成受限于特定的熔池流动强度窗口，当马兰戈尼应力因表面活性元素而减弱时，能够重现实验中观察到的宏观偏析特征。
 
 ---
 
-### [Symmetry-Constrained Machine Learning for Identifying Short-Range Correlations from Three-Dimensional Difference Pair Distribution Functions (3D-$\Delta$PDFs)](http://arxiv.org/abs/2612.04650v1)
-- **作者:** Yusu Wang, Zachary W. Anderson, Stephan Rosenkranz, Vishwas Rao, Mohammad Ramadan, Mihai Anitescu, Raymond Osborn
-- **研究目的:** 开发一个对称性约束的机器学习架构，以从实验三维差分对分布函数（3D-$\Delta$PDF）图中准确识别晶体材料中的短程结构畸变模式。
-- **主要发现:** 通过仅在物理前向模型生成的地图上训练卷积神经网络，实现了在无序材料分析中准确预测短程结构畸变，其预测结果与专家传统分析模型高度一致。
+### [Systematic construction of numerical basis sets from radial moments of confined atoms](http://arxiv.org/abs/2612.06965v1)
+- **作者:** Zheng Pan, Rundong Zhao
+- **研究目的:** 开发一种无需对标参考分子或固体、直接从受限原子系统地构建数值原子中心轨道 (NAO) 基函数的方法。
+- **研究目的:** 证明了利用受限原子的径向矩可以系统地扩充基函数，在分子原子化能、晶体状态方程和能带结构等基准测试中展现出良好的系统收敛性与高精度。
 
 ---
 
-### [Green's functions for semi-infinite narrow achiral (2m,m) nanoribbons](http://arxiv.org/abs/2612.04606v1)
-- **作者:** Lyuba Malysheva
-- **研究目的:** 基于 Su-Schrieffer-Heeger-Hückel 型哈密顿量，推导半无限窄非手征 $(2m, m)$ 型石墨烯纳米带（萘和芘分子链）格林函数的精确解析表达式。
-- **主要发现:** 成功得到了半无限及无限萘和芘低聚物格林函数的解析关系，可用于计算分子导线系统中的透射系数。
+### [Suppression of Charge Density Wave in Single Layer TiSe2 by Interfacial Effect](http://arxiv.org/abs/2612.06951v1)
+- **作者:** Yongqing Cai, Zixuan Wu, Yunlong Liu, Ruohan Lv, Jingya Guo, Zixuan Ning, Vladimir Vasilyevich Uglov, Jijun Zhao, Huimin Zhang
+- **研究目的:** 研究衬底界面效应对外延单层 $\mathrm{TiSe}\_2$ 中电荷密度波 (CDW) 态稳定性的影响。
+- **主要发现:** 发现单层 $\mathrm{TiSe}\_2$ 在双层石墨烯上时 $2 \times 2$ CDW 序得以保持，而在 $\mathrm{SrTiO}\_3(111)$ 衬底上由于强界面键合而被抑制，但在双层 $\mathrm{TiSe}\_2$ 薄膜中该 CDW 序可完全恢复。
 
 ---
 
-### [Benchmarking DT-ARPES: A Data Analysis Tool for Time- and Angle-Resolved Photoemission Spectroscopy](http://arxiv.org/abs/2612.04600v1)
-- **作者:** Iftakhar Bin Elius, Nathan Valadez, Abul K. Azad, Henry Kapteyn, Madhab Neupane, Filip Ronning, Antoinette J Taylor, Margaret Murnane, Tika R. Kafle
-- **研究目的:** 开发并评估一个名为 DT-ARPES 的开源数据分析工具包，旨在为时间与角分辨光电子能谱（tr-ARPES）提供标准化的可重复工作流。
-- **主要发现:** 通过对实验和合成数据集的基准测试，验证了 DT-ARPES 在准确提取弛豫时间、相干模频率、能隙以及解耦准粒子相互作用方面的有效性，并揭示了不同模型拟合引入的偏差。
+### [Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation](http://arxiv.org/abs/2612.06949v1)
+- **作者:** Jingya Guo, Yongqing Cai, Yunlong Liu, Zixuan Wu, Zixuan Ning, Ruohan Lv, Xiaofu Zhang, Zhongpei Feng, Jijun Zhao, Huimin Zhang
+- **研究目的:** 系统研究高品质 $\mathrm{YBCO}$ 超导薄膜在可见光激光辐照下的非平衡光响应及超导转变行为。
+- **主要发现:** 发现 $\mathrm{YBCO}$ 薄膜的超导转变温度随激光辐照功率的变化呈现出具有双极大值的两个不同钟罩形区域。
 
 ---
 
-### [Efficient transduction of information into stored free energy](http://arxiv.org/abs/2612.04599v1)
-- **作者:** Antonio Patrón Castro, Prithviraj Basak, Kensaku Chida, John Bechhoefer, David A. Sivak
-- **研究目的:** 设计一种理论信息引擎，旨在实现将获取的信息完全转化并储存为自由能，同时不产生直接功耗。
-- **主要发现:** 通过在可控多维谐振势阱中对过阻尼布朗粒子进行有限精度测量与动态更新，实现了信息向垂直位移储存的引力自由能的高效无损转换。
+### [Distilling Microscopic Interactions into Analytical Descriptors for Band-Edge Prediction in Layered Oxychalcogenides](http://arxiv.org/abs/2612.06915v1)
+- **作者:** Subrata Pal, Sanghamitra Neogi
+- **研究目的:** 将复杂的微观相互作用提炼为解析表达式，以预测层状氧硫属化合物 $\mathrm{Bi}\_2\mathrm{O}\_2\mathrm{Ch}$ ($\mathrm{Ch = S, Se, Te}$) 的导带底与价带顶。
+- **主要发现:** 通过校准后的紧束缚哈密顿量解析模型，能够高精度地重现应变作用下的带隙变化和 $\mathrm{Bi}\_2\mathrm{O}\_2\mathrm{Te}$ 的近带隙闭合行为，为无须重复第一性原理计算的能带工程提供了理论基础。
 
 ---
 
-### [Orbital angular momentum and nonparaxial effects in the optical response of two-dimensional Dirac materials](http://arxiv.org/abs/2612.04542v1)
-- **作者:** Gabriel D. Fernandes, Tatiana G. Rappoport, N. M. R. Peres
-- **研究目的:** 在低能 regime 下，发展一种用于描述二维狄拉克材料在任意单色传播光束作用下光学吸收和能谷选择性响应的解析方法。
-- **主要发现:** 证明了当入射光束偏离傍轴极限时，光学吸收对光的空间结构变得敏感，例如通过增大拉盖尔-高斯光束的拓扑电荷或紧聚焦可显著增强光学吸收。
+### [Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO$\_3$ films on Si substrate](http://arxiv.org/abs/2612.06908v1)
+- **作者:** D. G. Jeong, Yeon Jong Jin, D. J. Kim, Catherine Dubourdieu, Jong Seok Lee
+- **研究目的:** 测量并阐明夹在 $\mathrm{Pt}$ 换能器与 $\mathrm{Si}$ 衬底之间的超薄非晶 $\mathrm{SrTiO}\_3$ 膜的热传导机制。
+- **主要发现:** 结构网络的改变和降低的堆积密度通过增强非谐振动和振动散射，导致非晶 $\mathrm{SrTiO}\_3$ 表现出异常低的热导率。
 
 ---
 
-### [Large scale variational preparation of MPS with optimal depth scaling in correlation length](http://arxiv.org/abs/2612.04509v1)
-- **作者:** Riccardo Cioli, David Aram Korbany
-- **研究目的:** 提出一种经典变分算法，用于将具有有限关联长度的量子多体态（以矩阵乘积态 MPS 表示）近似编译为浅深度双量子比特门量子电路。
-- **主要发现:** 通过自动微分与逐层截断，在多达 300 个格点的自旋链研究中发现电路深度与关联长度保持最优的 $\tilde O(\xi)$ 标度关系。
+### [Quasiparticle Electronic Structure in Large Complex Solids from Learned Real-Space Dynamical $GW$ Self-Energies](http://arxiv.org/abs/2612.06902v1)
+- **作者:** Si-Yu Wang, Xin-Gao Gong, Ji-Hui Yang
+- **研究目的:** 开发一个名为 QSENet 的机器学习框架，用于从局域原子环境预测频率依赖的实空间 $GW$ 自能，从而高效计算大型复杂固体的准粒子电子结构。
+- **主要发现:** 训练好的模型能够准确预测未见结构的 $GW$ 准粒子能带，并成功应用于非晶硅和包含1,876个原子的扭转氮化硼双层等大体系，揭示了 $GW$ 修正对导带特征的显著影响。
 
 ---
 
-### [Nontriviality proof of the three-fermion QCA in 3d](http://arxiv.org/abs/2612.04519v1)
-- **作者:** Jeffrey Kwan, David M. Long, Jeongwan Haah
-- **研究目的:** 证明三维量子元胞自动机（QCA）解耦三维三费米子 Walker-Wang 模型具有非平庸性。
-- **主要发现:** 通过分析二维边界上的伴随代数及其边界无界蔓延同构性质，证明了该三维费米子 QCA 不能表示为有限深度么正电路与平移的复合。
+### [Supercurrent limits and Majorana localization near a Lifshitz point](http://arxiv.org/abs/2612.06877v1)
+- **作者:** Tigran A. Sedrakyan, Ke Wang
+- **研究目的:** 研究拓扑超导线中超电流优化与马约拉纳末端态空间隔离之间的定量关系及低温 crossover 行为。
+- **主要发现:** 发现恰在二次能隙闭合处，平衡刚度会出现正比于 $-T^{-1/2}$ 的负贡献，且有限动量闭合处会导致马约拉纳局域长度发散，表明顺应电流最大值可能会削弱空间隔离。
 
 ---
 
-### [Two-dimensional coherent spectroscopy for nonlinear magnetophononic dynamics](http://arxiv.org/abs/2612.04511v1)
-- **作者:** B. Demazure, G. S. Uhrig, B. Normand
-- **研究目的:** 利用二维相干光谱学（2DCS）研究量子磁性材料中磁声子动力学的非线性响应。
-- **主要发现:** 通过泵浦-泵浦-探测计算完整揭示了磁声子激发的高阶非线性响应特征，展示了由杂化激发连续能量范围导致的对角及反对角条纹特征。
+### [Registry-selective reconstruction and localized moire states in twisted bilayer PtSe2](http://arxiv.org/abs/2612.06869v1)
+- **作者:** Zeyu Liu, Zhongqin Zhang, Cong Wang, Wei Ji
+- **研究目的:** 结合机器学习原子间势与第一性原理计算，研究扭转双层 $1\mathrm{T}\text{-}\mathrm{PtSe}\_2$ 中的原子重构及其对层间耦合和电子态的影响。
+- **主要发现:** 随着转角的减小，系统发生重构机制的交叉，堆积能级差决定了莫尔畴的形貌，而重构则调制了能带带隙并诱导出呼吸型凯戈姆电子晶格。
 
 ---
 
-### [A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet](http://arxiv.org/abs/2612.04508v1)
-- **作者:** Matt Shmukler, Mulundano Machiya, Bartek Fecko, Haitao Zhang, Tian Zhong
-- **研究目的:** 在化学计量比稀土反铁磁体中实现相干光学发射体与磁子共存并耦合的混合量子系统。
-- **主要发现:** 在富含铒的 $\text{Er}\_2\text{O}\_3$ 晶体中观测到了长相干寿命的电信波段光学跃迁，并证明了磁子可以反过来调控光学相干性。
+### [Electric Dzyaloshinskii--Moriya interaction and ferroaxial phonon instability in ${\rm K\_2Zr(PO\_4)\_2}$](http://arxiv.org/abs/2612.06861v1)
+- **作者:** Yu Xie, Rikuto Oiwa, Satoru Hayami
+- **研究目的:** 通过将第一性原理力常数分解为对称性自适应多极子基底，研究电 Dzyaloshinskii-Moriya (eDM) 相互作用在 $\mathrm{K\_2Zr(PO\_4)\_2}$ 铁轴不稳定性中的作用。
+- **主要发现:** 最近邻 $\mathrm{O}\_{6i}$ 原子之间的 eDM 相互作用为不稳定布里渊区中心 $A\_{2g}$ 光声子模提供了最大的负刚度贡献，是驱动铁轴声子软化的微观根源。
 
 ---
 
-### [Quantum metrology with states adaptively driven out of equilibrium](http://arxiv.org/abs/2612.04505v1)
-- **作者:** Takanao Ishii, Hari Kumar Yadalam, Mark T. Mitchison, Masahito Ueda, Janet Anders, Jesús Rubio
-- **研究目的:** 探索通过自适应将系统驱动出平衡态来突破传统热平衡量子计量精度极限的方法。
-- **主要发现:** 推导了幺正控制下非平衡态量子费雪信息的上界，并证明了“瞬时冲击加淬火”的自适应贝叶斯协议能够实现针对总驱动时间的海森堡标度。
+### [Tensor network study of the thermal Hall effect in the kagome antiferromagnet](http://arxiv.org/abs/2612.06856v1)
+- **作者:** Yuma Nakanishi, Kota Ido, Satoshi Morita, Takahiro Misawa, Youhei Yamaji, Tsuyoshi Okubo
+- **研究目的:** 利用指数热张量重整化群方法，研究自旋-$1/2$ 卡戈姆反铁磁体在磁化平台态下的有限温度热霍尔效应。
+- **主要发现:** 发现在 $1/3$ 磁化平台中热霍尔电流保持边缘局域化，而在 $1/9$ 平台中冷却时会扩散到体内，二者伴随不同的比热特征。
 
 ---
 
-### [Combinatorial optimization with Majorana fermions](http://arxiv.org/abs/2612.04502v1)
-- **作者:** Jérémie Gince, Muhammad Zubair, Ahsan Javed Awan, Stefanos Kourtis
-- **研究目的:** 基于马约拉纳费米子的动力学开发两类近似优化算法，并在大规模最大割（MaxCut）问题上进行基准测试。
-- **主要发现:** 提出了可在多项式时间内运行的变分马约拉纳方法（$\gamma\text{QAOA}$ 和 $\gamma\text{MF}$），其中 $\gamma\text{MF}$ 能够扩展到具有 $10^5$ 个顶点的图，并在稠密图上表现出优于 Goemans-Williamson 算法的性能。
+### [Polarization-Controlled Interface Registry in Sliding Ferroelectric Tunnel Junctions](http://arxiv.org/abs/2612.06843v1)
+- **作者:** Omar Taha, Kai Huang, Evgeny Y. Tsymbal
+- **研究目的:** 研究滑动铁电隧道结中极化反转本身如何产生所需的结构不对称性并影响遂道电电阻 (TER)。
+- **主要发现:** 极化反转改变了界面堆积方式，在石墨电极未掺杂或对称掺杂时可产生超过 3,000% 的零偏压 TER，而不对称掺杂更可使 TER 提升至约 12,000%。
 
 ---
 
-### [Two-dimensional Coherent Spectroscopy of Composite Collective Excitations](http://arxiv.org/abs/2612.04503v1)
-- **作者:** B. Demazure, G. S. Uhrig, B. Normand
-- **研究目的:** 阐明二维相干光谱学（2DCS）中对角条纹特征作为复合集体激发非线性响应特征的普适物理来源。
-- **主要发现:** 通过对自旋-派尔斯链材料 $\text{CuGeO}\_3$ 的计算，证实了 2DCS 谱中的对角和反对角条纹准确反映了复合激发分解为其基本连续能量成分的内在连续动力学。
+### [Robust Hyperuniform Scaling and Extensive Ground-State Degeneracy in Classical Dimer Models on Topologically Disordered Triangular Networks](http://arxiv.org/abs/2612.06833v1)
+- **作者:** Yufeng Yang, Duyu Chen
+- **研究目的:** 考察拓扑无序（如位错和分立缺陷）对三角网络上经典二聚体模型的超均匀标度律及基态简并度的影响。
+- **主要发现:** 尽管存在高浓度拓扑缺陷，经典二聚体模型仍能保持超均匀标度指数 $\alpha=4$ 和广泛的基态简并度，证明了受约束二聚体系统对拓扑无序具有高度鲁棒性。
 
 ---
 
-### [Programmable Frustrated XY Magnets on a Superconducting Processor](http://arxiv.org/abs/2612.04489v1)
-- **作者:** Andreas Feuerpfeil, Johannes Motruk, Dmitry Abanin, Nikita Astrakhantsev
-- **研究目的:** 提出利用超导处理器中的远失谐透射子作为虚拟相互作用媒介，实现可编程受挫 XY 磁体的方法。
-- **主要发现:** 成功构建了可连续扫描方格子 $J\_1\text{-}J\_2$、各向异性三角晶格和呼吸 kagome 晶格的超导量子模拟器，为解决量子自旋液体和解禁闭量子临界点等开放问题提供了超越一维张量网络的手段。
+### [Auxiliary-Field Quantum Monte Carlo with Correlated Variational Trial Wave Functions: Symmetry Projection, Benchmarks, and Analysis](http://arxiv.org/abs/2612.06829v1)
+- **作者:** Zixiang Lu, Zhuboyan Guo, Zhi-Yu Xiao, Shiwei Zhang
+- **研究目的:** 将对称性投影便捷且高效地结合到辅场量子蒙特卡洛 (AFQMC) 的相关变分试探波函数随机实现中，并对其精度和收敛性进行系统评估。
+- **主要发现:** 该方法在开壳层原子、分子链及强关联 $\mathrm{Fe}\_2\mathrm{S}\_2$ 模型中表现出极高精度，且针对 TS12 数据集的单重态-三重态劈裂计算结果在化学精度之内与实验相符。
 
 ---
 
-### [Impurity Detection of Ground-State Phases in Two-Dimensional Quantum Magnets](http://arxiv.org/abs/2612.04486v1)
-- **作者:** Mostafa Ali, Ceren B. Dag
-- **研究目的:** 研究二维量子磁体中单自旋杂质的动力学与纠缠特性，以将其作为探测宿主基态相的局域探针。
-- **主要发现:** 证明了杂质磁化的相干振荡频率和杂质-宿主纠缠能够有效区分铁磁相、量子临界点以及无隙易平面相，为探测无能隙量子态提供了局域动力学特征。
+### [LoopMOF: Looped Diffusion for All-Atom Generation of Metal-Organic Frameworks](http://arxiv.org/abs/2612.06822v1)
+- **作者:** Fengxu Yang, Jack D. Evans
+- **研究目的:** 提出一个名为 LoopMOF 的两阶段全原子生成模型，用于实现金属有机框架 (MOF) 的高效、无条件从头生成。
+- **主要发现:** 生成的 30 万个 MOF 结构经过弛豫后，有 73.4% 通过了有效性检查，50.3% 保持了严格的键图有效性，且模型成功重现了实验合成的真实材料。
 
 ---
 
-### [Josephson spectroscopy of Higgs mode in Eliashberg superconductors](http://arxiv.org/abs/2612.04482v1)
-- **作者:** Maxim Dzero, Alex Levchenko
-- **研究目的:** 探讨强电子-声子耦合超导体中集体振幅（Higgs）模在电压偏置隧道结中的约瑟夫森光谱学特征。
-- **主要发现:** 证明了当直流偏压满足 $2eV = \hbar\omega\_{\text{H}}$ 时，Higgs 模会从电压源吸收能量，从而在电流-电压特性曲线上产生一个可以直接测定其结合能的峰值。
+### [SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials](http://arxiv.org/abs/2612.06801v1)
+- **作者:** Anyi Li, Jiacheng Cen, Ning Lin, Xingyu Wang, Junyi Yue, Jianwen Liang, Wenbing Huang
+- **研究目的:** 提出一个基于统一局域性原理的尺寸外推高效几何模型 (SEE)，用于非晶态材料的结构预测与生成建模。
+- **main discoveries:** 实验表明，SEE 在大外推尺寸下的结构保真度以及与参考能量/受力分布的契合度上均优于多种基准模型，同时显著提升了推理速度。
 
 ---
 
-### [Fermion-Monopole Scattering: From Instantons to Rotor and Back](http://arxiv.org/abs/2612.04487v1)
-- **作者:** Hao Geng, Zekai Wang
-- **研究目的:** 研究单费米子与平滑 't Hooft-Polyakov 磁单极子散射中的么正性谜题，阐明阿贝尔瞬子与费米子-转子模型之间的深层联系。
-- **主要发现:** 构造了同位旋转子瞬子（isorotation instantons），并建立了一套显式的转子算符与规范不变理论算符之间的字典，成功解析了磁单极子么正性谜题同时保持了电荷与味量子数。
+### [The Positive Temperature Coefficient of Hole Mobility in Two-dimensional Indium Selenide Driven by Van Hove Singularity](http://arxiv.org/abs/2612.06750v1)
+- **作者:** Jianshi Sun, Cheng Shao, Meng An, Ao Wang, Shouhang Li
+- **研究目的:** 利用基于模式分辨的第一性原理计算，探讨二维硒化铟 (2D-InSe) 中空穴迁移率温度系数异常的微观物理机制。
+- **主要发现:** 归因于倒墨西哥帽形价带结构引起的范霍夫奇点，电子-声子散射率出现非单调极小值，使得 2D-InSe 的空穴迁移率在 600 K 时比室温提高了 16.8%。
 
 ---
 
-### [Spin-charge separation in 1d Momentum-Mixing Hatsugai-Kohmoto](http://arxiv.org/abs/2612.04476v1)
-- **作者:** Amir Ibrahim, Peizhi Mai, Philip W. Phillips
-- **研究目的:** 利用动量混合 Hatsugai-Kohmoto 框架（MMHK）精确计算一维 Hubbard 模型中的自旋和电荷速度。
-- **主要发现:** 仅通过 10-动量混合方案，就在广泛的掺杂和相互作用强度范围内获得了与精确 Bethe ansatz 结果误差极小的自旋和电荷速度，验证了 MMHK 处理强关联物理的通用性与准确性。
+### [Unveiling the strain-spin dual-glass state in all-d-metal Heusler alloy Ni$\_2$MnTi: A SCAN meta-GGA perspective](http://arxiv.org/abs/2612.06738v1)
+- **作者:** Vladimir V. Sokolovskiy, Ksenia R. Erager, Danil R. Baigutlin, Daniil V. Novokreshenov, Vasiliy D. Buchelnikov, Olga N. Miroshkina
+- **研究目的:** 采用 SCAN 元广义梯度近似 (meta-GGA) 泛函重新评估全 $d$ 金属赫斯勒合金 $\mathrm{Ni}\_2\mathrm{MnTi}$ 的基态与热力学稳定性，以解决传统 GGA 与实验之间的矛盾。
+- **主要发现:** SCAN 泛函预测该合金具有一个本质上平坦的能量景观，其中四方畸变、纳米孪晶和立方构型激烈竞争，这解释了实验上观察到的应变-自旋双玻璃态的微观起源。
 
 ---
 
-### [Flavor-incoherent Luttinger liquids from emergent paraparticles](http://arxiv.org/abs/2612.04345v1)
-- **作者:** Chinmay Giridhar, Vir B. Bulchandani
-- **研究目的:** 研究凝聚态物质中涌现的具有 $R$ 矩阵交换统计特性的准粒子（即“仲粒子”）在低能下的有效场论性质。
-- **主要发现:** 证明了 Maassarani-Mathieu 自旋链在一般填充率下的低能有效理论是一种“味不相干的 Luttinger 液体”，其单粒子关联函数呈指数衰减，反映了仲粒子费米海的指数味简并。
+### [Discovery of novel Ni-Based Layered Structure and its Derivatives](http://arxiv.org/abs/2612.06697v1)
+- **作者:** Xu Chen, Jian-gang Guo, Tianping Ying
+- **研究目的:** 通过在镍基层状材料中引入锑和铜的替代掺杂，探索新型镍基层状结构及其衍生化合物。
+- **主要发现:** 成功发现了具有正交畸变的 $\mathrm{La}\_2\mathrm{O}\_2\mathrm{Ni}\_5\mathrm{Sb}\_3$ 以及两种新化合物 $\mathrm{LaONi}\_{2-x}\mathrm{Cu}\_2\mathrm{Sb}\_2$ 和 $\mathrm{LaOCu}\_{2-x}\mathrm{Sb}$，并详细表征了其结构演化与常压物性。
 
 ---
 
-### [Quantum inverse Faraday effect from optical hopfions](http://arxiv.org/abs/2612.04333v1)
-- **作者:** Emma Minarelli, R. Matthias Geilhufe
-- **研究目的:** 研究拓扑光（特别是光学 hopfions）与非吸收材料相互作用时产生的量子逆法拉第效应。
-- **主要发现:** 证明了当非吸收材料被光学 hopfions 照射时，感应磁化强度正比于入射光拓扑不变量 Hopf 指数的整数值，这为通过测量量子化磁响应来测定光拓扑指数的传感器设计奠定了基础。
+### [High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database](http://arxiv.org/abs/2612.06655v1)
+- **作者:** Biswas Rijal, Josiah Roberts, Simon Divilov, Jon-Paul Maria, William G. Fahrenholz, Douglas E. Wolfe, Donald W. Brenner, Stefano Curtarolo, Eva Zurek
+- **研究目的:** 开发高通量工作流，直接利用 AFLOW 数据库中的能量、受力和应力数据训练机器学习矩张量势 (MTPs)，用于预测二元合金的弹性与热力学性质。
+- **主要发现:** 训练出的 MTPs 对 276 种二元无机化合物弹性常数和体积/剪切模量的预测值与基准数据高度吻合，且形成能预测的平均绝对误差小于 $75\text{ meV/atom}$。
 
 ---
 
-### [Electromechanics based on inductive coupling in a DC-SQUID with highly transparent Josephson junctions](http://arxiv.org/abs/2612.04316v1)
-- **作者:** T. Cubaynes, S. Klingel, T. Althuon, C. Sürgers, W. Wernsdorfer
-- **研究目的:** 提出一种基于碳纳米管纳米机械谐振器与超导传输线谐振器之间电感耦合的新型机电耦合平台。
-- **主要发现:** 证明了利用悬浮超导体-常金属-超导体（SNS）约瑟夫森结的固有非线性，单光子强耦合 regime 在现有实验参数下完全可行，并可用于生成机械薛定谔猫态。
+### [Ladder Resummations and Time-Linear Green's Functions for Two-Body Loss and Gain in Open Quantum Systems](http://arxiv.org/abs/2612.06643v1)
+- **作者:** Thomas Blommel, Vojtech Vlcek
+- **研究目的:** 在开量子系统的 Keldysh 轮廓图解 Lindblad 微扰理论中，发展针对双体损耗和增益顶角的阶梯重求和方法。
+- **主要发现:** 推导出了随传播时间呈线性标度的运动方程，且动态屏蔽阶梯 (DSL) 方案在单格点上表现出准确性，成功再现了损耗的量子芝诺 crossover 行为及杂质自能的频率依赖性。
 
 ---
 ---
 
-### [Monodromy defects, anomalies, and spontaneous symmetry breaking](http://arxiv.org/abs/2612.04305v1)
-- **作者:** Philip Boyle Smith, Marco Caramanti, Gabriel Cuomo, Michele Tortora, Yifan Wang
-- **研究目的:** 详细分析 $3$ 维全局反常（特别是费米子宇称扭曲缺陷上马约拉纳费米子的时间反演反常）的物理影响，并在自由费米子和具大 $N$ 的 Gross-Neveu 不动点等受控模型中验证这些发现。
-- **主要发现:** 证明了对称性破缺会导致偏离缺陷的奇特散射（其中出射激发属于扭曲扇区），并且某些最近引入的 crosscap 缺陷可以被解释为费米子宇称单odromy线的端点，并带有由三维反常决定的分数字旋。
+### [Homogenization of disordered mechanical lattices](http://arxiv.org/abs/2612.06616v1)
+- **作者:** Jacinto Ulloa, Patricio Rodríguez, Esteban Samaniego, María del Pilar Ariza, Michael Ortiz
+- **研究目的:** 探索结构无序性对机械超材料有效响应的影响，并发展一种通过变分均匀化技术获取与实现相关的广义连续介质模型的方法。
+- **主要发现:** 研究表明，对于二维含扰动格子，采样均匀化能量与完全非周期离散响应之间的差异随宏胞尺寸的增大而减小，这与统计学上的自平均性质相一致。
 
 ---
 
-### [A microstructure-informed continuum model for nonlinear resonant dynamics and slow recovery in granular rock](http://arxiv.org/abs/2612.04299v1)
-- **作者:** Ryley G. Hill, Robert A. Guyer, Paul A. Johnson, Zhou Lei, Christopher W. Johnson
-- **研究目的:** 开发一个基于微观结构的二维连续介质框架，以连接晶粒级异质性与宏观声学观测，模拟颗粒岩石中的非线性共振动力学和慢恢复现象。
-- **主要发现:** 模拟结果成功再现了从线性共振到振幅依赖的软化、左倾峰值不对称性以及逐渐的激发后频率恢复，表明非复杂和历史依赖的响应源于晶粒边界架构。
+### [Atomic-level structure and pressure-density response of Fe-O compounds at deep Earth and exoplanetary interior conditions](http://arxiv.org/abs/2612.06592v1)
+- **作者:** Ian K. Ocampo, Donghoon Kim, Raymond F. Smith, Federica Coppari, Stefano Racioppi, Eva Zurek, J. Ryan Rygg, D. Alex Chin, Marius Millot, Jon H. Eggert, Thomas S. Duffy
+- **研究目的:** 测定极端压力下氧化铁（$\mathrm{Fe\_2O\_3}$ 和 $\mathrm{Fe\_3O\_4}$）的原子级晶体结构与密度响应，以探讨其在地球深部及系外行星内部条件下的地动力学和地球化学演化作用。
+- **主要发现:** 实验发现在高压下 $\mathrm{Fe\_2O\_3}$ 维持 $\theta$-$\mathrm{Fe\_2O\_3}$ 结构并在超 468 GPa 时转变为无序结构，而 $\mathrm{Fe\_3O\_4}$ 在 248–477 GPa 范围内表现出 $\mathrm{Th\_3P\_4}$ 型晶体结构，这为估算地球内核密度亏损及超级地球内部成分提供了重要依据。
 
 ---
 
-### [Verification by design for AI-generated scientific software: a controlled experiment](http://arxiv.org/abs/2612.04471v1)
-- **作者:** Cristiano Malica
-- **研究目的:** 建立严格的验证准则以评估和验证 AI 生成的科学软件代码的正确性，并进行对照实验。
-- **主要发现:** 尽管不同的公式化实现和独立代码在收敛设置下平均一致性在 1% 以内，但一致性并不能完全证明正确性，因此可靠性取决于验证途径的独立性而非仅靠共识。
+### [Spectral Hole Burning, Energy Level Structure, and Optical Coherence of Tm$^{3+}$:LiTaO$\_3$](http://arxiv.org/abs/2612.06533v1)
+- **作者:** Carter Gall, Jason Scott, Rufus Cone, Charles Thiel, Matt Jaffe
+- **研究目的:** 在低温下表征掺铥钽酸锂（$\mathrm{Tm^{3+}:\mathrm{LiTaO\_3}}$）的光谱烧孔、能级结构及光学相干性。
+- **主要发现:** 该材料展现出长达数分钟的超长光谱烧孔寿命以及对铷 D1 线的中心重合性，证明其作为无磁场光谱滤波器和量子网络器件平台的巨大潜力。
 
 ---
 
-### [Reprogrammable spin-wave filtering via S-state/vortex switching in a YIG/CoFeB nanodisk magnonic crystal](http://arxiv.org/abs/2612.04253v1)
-- **作者:** Junyoung Hyun, Krzysztof Szulc, Mateusz Zelent, Lukáš Flajšman, Maciej Krawczyk, Aswani Gopakumar, Carsten Dubs, Paweł Gruszecki, Sebastiaan van Dijken
-- **研究目的:** 研究利用邻近 CoFeB 纳米圆盘磁性织构（S 态与涡旋态的转换）作为控制参数，实现其带结构可重构的磁振子晶体。
-- **主要发现:** 内部自旋织构的切换能够重新配置传输带隙，并在 2.73 和 2.84 GHz 下产生接近一个数量级的振幅对比度，确立了其作为低阻尼磁振子薄膜中自旋波传输编程自由度的地位。
+### [Phonon Monte Carlo Study of Thermal Transport between a Nanoscale Tip and a Substrate](http://arxiv.org/abs/2612.06524v1)
+- **作者:** Masoud Aghaamini, Liping Wang, Qing Hao
+- **研究目的:** 耦合频率依赖的声子蒙特卡罗模拟与傅里叶定律分析，以量化纳米级尖端加热下 Si 和 GaN 基底的接触尺寸相关有效热导率（$k\_{\mathrm{eff}}$）。
+- **主要发现:** 随着接触斑半径的减小，自接触区域向基底的弹道声子输运占主导地位，导致由于弹道热阻引起 $k\_{\mathrm{eff}}$ 显著下降。
 
 ---
 
-### [Non-Gaussian 1/f Noise as a Probe of Correlated Skyrmion Dynamics in Magnetic Heterostructure](http://arxiv.org/abs/2612.04201v1)
-- **作者:** Preet Kamal, Saroj Kumar Mishra, Sudeshna Samanta, Jyoti Ranjan Mohanty, Debangsu Roy
-- **研究目的:** 利用低频电阻涨落研究包含磁性斯格明子的多层膜中的室温磁化动力学。
-- **主要发现:** 噪声功率谱密度对磁性织构不敏感，但涨落的第二个谱能够将斯格明子相与条纹磁畴态区分开，且斯格明子相呈现出强烈的非高斯噪声，表明其中存在关联的磁化动力学。
+### [Fractionalized Low and High Energy Excitations in Trimerized Spin-1/2 Chains](http://arxiv.org/abs/2612.06521v1)
+- **作者:** Snehasish Sen, Sudhansu S. Mandal
+- **研究目的:** 研究具有特定周期性耦合序列（$J\_2$-$J\_1$-$J\_2$）的三聚化自旋-1/2 链的低能与高能分数化激发，并与相关化合物进行比较。
+- **主要发现:** 推导了低能有效哈密顿量，发现低能激发为三聚体自旋的自旋子，并通过自洽平均场方法获取了可由非弹性中子散射及 X 射线散射探测的高能分数化激发。
 
 ---
 
-### [Surface free energy of CsPbBr3 perovskites from molecular simulations](http://arxiv.org/abs/2612.04144v1)
-- **作者:** T. Demchuk, A. Stelmakh, M. Kopcha, R. Melnyk, Ya. Patsahan, M. I. Bodnarchuk, M. V. Kovalenko, A. Baumketner
-- **研究目的:** 利用分子动力学和绝对亥姆霍兹自由能计算评估 $\text{CsPbBr}\_3$ 纳米晶体不同晶面的表面张力常数。
-- **主要发现:** 计算确定的绝对表面自由能常数在 $65\text{--}99\text{ }k\_B T\text{ nm}^{-2}$ 范围内，且不同晶面间的微小差异表明有限纳米晶体中的表面贡献将始终倾向于立方几何构型。
+### [Training data for machine-learned potentials of tungsten borides at extreme conditions](http://arxiv.org/abs/2612.06520v1)
+- **作者:** S. Azadi, T. D. Kühne, M. S. Bahramy
+- **研究目的:** 为钨、硼和氦的机器学习原子间势能面生成高精度的密度泛函理论训练数据，以适应极端条件下的模拟。
+- **主要发现:** 通过包含多种相、点缺陷、表面及热固液体的 1,836 个标记数据，发现钨液体中的力在电子温度变化下显著改变，证明电子温度必须作为势函数的输入参量。
 
 ---
 
-### [Identifying anchoring groups that are stable on the WO3 surface in aqueous environments](http://arxiv.org/abs/2612.04121v1)
-- **作者:** Matthias Knodt, Stephan Kümmel
-- **研究目的:** 使用密度泛函理论确定可能的锚定基团在显式水合 $\text{WO}\_3$ 表面上的结合强度，以寻找在水环境稳定锚定的基团。
-- **主要发现:** 计算表明苯膦酸和苯基硅烷三醇是为水合 $\text{WO}\_3$ 表面提供稳定锚定的有前景的候选者。
+### [Electronic Properties, Energetics, and Migration of Neutral $180^\circ$ Domain Walls in Al\textsubscript{1-x}Sc\textsubscript{x}N](http://arxiv.org/abs/2612.06506v1)
+- **作者:** Atanu Paul, Laurent Bellaiche, Rémi Arras, Charles Paillard
+- **研究目的:** 利用第一性原理计算研究 wurtzite 结构的 $\mathrm{Al\_{1-x}Sc\_xN}$ 中中性 $180^\circ$ 畴壁的能量学、电子性质及迁移行为。
+- **主要发现:** 掺钪（Sc）降低了 $(10\bar{1}0)$ 和 $(11\bar{2}0)$ 两种取向畴壁的能量以及体系的带隙，且畴壁迁移势垒随 Sc 浓度的增加而降低。
 
 ---
 
-### [Exposing Open-Boundary Spectra and Complex Momenta from Bulk Measurements](http://arxiv.org/abs/2612.04121v1)
-- **作者:** Ao Yang, Chen Fang
-- **研究目的:** 探索在非厄米系统中如何仅通过周期性体态的测量来揭示开边界能谱和复动量。
-- **主要发现:** 证明了用微弱静态势探测周期性体态会在缓变格林函数的微扰中暴露出开边界能谱和复动量，且该机制可推广至相互作用系统。
+### [Hidden topology and depth-dependent helicity of magnetic bubbles in ferrimagnetic DyCo$\_3$ thin films](http://arxiv.org/abs/2612.06499v1)
+- **作者:** Kauser Zulfiqar, Martin Lang, Swapneel Amit Pathak, Dieter Lott, Hans Fangohr, Guido Meier, Samuel J. R. Holt
+- **研究目的:** 运用微磁学模拟解析 50 纳米厚铁磁亚铁磁性 $\mathrm{DyCo\_3}$ 薄膜中磁泡的内部三维自旋结构与隐藏拓扑。
+- **主要发现:** 发现了两种具有几乎相同面外磁化轮廓的亚稳磁泡状态，其中一种表现出受厚度依赖退磁场驱动的螺旋度扭曲，并通过模拟成像指出倾斜 X 射线显微镜可有效区分它们。
 
 ---
 
-### [Microwave-Driven Quantum State Transfer between Fluxoniums](http://arxiv.org/abs/2612.04086v1)
-- **作者:** P. A. Gladilovich, R. A. Migdisov, A. V. Sabluk, N. A. Maleeva
-- **研究目的:** 数值研究通过公共半波总线谐振器耦合的两个磁通量子比特（fluxoniums）之间微波驱动的量子态传输。
-- **主要发现:** 使用矩形驱动脉冲在 50 ns 的时间尺度上实现了 99.977% 的激发传输保真度和 99.810% 的相位校正任意态传输保真度。
+### [Spin-position locking in a reciprocal non-Hermitian system](http://arxiv.org/abs/2612.06422v1)
+- **作者:** Shashwat Chakraborty, Samuel Panjwani, Yoonseok Hwang, Gaurav Bahl, Taylor L. Hughes
+- **研究目的:** 证明互易非厄米系统能够将不同的内部自旋扇区映射到空间分辨的输出端，并在拓扑电路中实现这一效应。
+- **主要发现:** 实现了自旋扇区与定域角之间的“自旋-位置锁定”，为混合反常提供了实空间解复用实验证据，并建立了互易非厄米解复用的设计原理。
 
 ---
 
-### [Topological bound states in the continuum in a non-Hermitian Hamiltonian: A single quantum dot coupled to a topological necklace](http://arxiv.org/abs/2612.04076v1)
-- **作者:** Clemente Becerra, David Zambrano, Juan Pablo Ramos-Andrade, Sergio Bravo, Pedro Orellana
-- **研究目的:** 研究电子通过耦合到常规引线和建模为 Su-Schrieffer-Heeger (SSH) 链的拓扑环的量子点的电子输运。
-- **主要发现:** 系统支持两种不同类型的连续谱束缚态（BICs），其中在不对称耦合下出现了一种零能量拓扑连续谱束缚态（TBIC）。
+### [Monopole operators and criticality of $(2+1)d$ self-dual Chern-Simons-Higgs transitions](http://arxiv.org/abs/2612.06416v1)
+- **作者:** Matthew Blakeney, Chong Wang, Yunchao Zhang
+- **研究目的:** 研究 $(2+1)$ 维 $\mathrm{SO}(4)\_{k,-k}$ 陈-西蒙斯-希格斯理论中的单极子算符，以揭示自对偶环面代码（toric code）相变的非微扰信息和红外稳定性。
+- **主要发现:** 通过大 $N\_b$ 展开计算了低能通量扇区中的单极子标度维数，其外推结果支持了 $\mathrm{SO}(4)\_{1,-1}$ 理论与 $3d$ 伊辛相变之间的红外对偶性猜想。
 
 ---
 
-### [Spin-orbit-induced magnetism and crystal-symmetry design of anomalous Hall effect in altermagnets](http://arxiv.org/abs/2612.04072v1)
-- **作者:** Jiahao Shentu, Jianting Dong, Yizhuo Song, Qing Zhang, Chen Wang, Jia Zhang
-- **研究目的:** 建立交变磁体（altermagnets）中反常霍尔电导率（AHC）的统一理论框架，并识别其主导阶贡献。
-- **主要发现:** 发现具有非相对论自旋简并能带的 $\text{CrSb}(1\text{-}100)$ 薄膜在费米能级处表现出达到数百 $\text{S/cm}$ 的内禀 AHC，其对反演和自旋轨道的依赖性得到了第一性原理计算的证实。
+### [Algebraic Gapped Phases: from Modules to Coideals](http://arxiv.org/abs/2612.06409v1)
+- **作者:** Shadi Ali Ahmad, Marc S. Klinger
+- **研究目的:** 建立有限指数、有限深度 $C^*$-代数包含与广义 $1$-范畴对称性有能隙相之间的对应关系。
+- **主要发现:** 通过将包含的子代数对应于弱 Hopf 代数的余理想，定义了由熵序参量区分的代数有能隙相，并在 $\text{Vec}\_G$ 和 $\text{Ising}$ 模型中进行了阐明。
 
 ---
 
-### [Common decoherence sweet-spots in hole spin qubits with aligned quantization axes](http://arxiv.org/abs/2612.04055v1)
-- **作者:** Federico Poggiali, Marion Bassi, Cornelius Carlsson, Dario Denora, Lucas E. A. Stehouwer, Davide Costa, Davide Degli Esposti, Menno Veldhorst, Asser Elsayed, Giordano Scappucci
-- **研究目的:** 研究低无序 $\text{Ge/SiGe}$ 异质结构中两个空穴自旋量子比特的各向异性相干增强，并寻找共有的退相干甜蜜点（sweet spots）。
-- **主要发现:** 通过映射纵向自旋-电场磁化率，确定了共同的退相干甜蜜点，并证明相干性增强需要同时抑制电荷噪声和超精细噪声，测得延长的 Hahn-echo 相干时间为 396(5) $\mu\text{s}$。
+### [Spectroscopic signature of $4π$-periodicity in Quantum Spin Hall topological Josephson junctions](http://arxiv.org/abs/2612.06396v1)
+- **作者:** Andrea Richaud, Edoardo Latini, Fabrizio Dolcini, Alessandro Crippa, Fausto Rossi
+- **研究目的:** 研究基于量子自旋霍尔拓扑约瑟夫森结中安德列夫束缚态跃迁的微波光谱方法，以观测真正的拓扑 $4\pi$ 周期性。
+- **主要发现:** 预测了由于费米子宇称守恒引起的 $4\pi$ 周期性微波响应，其特征是局限于特定相位区间的相干拉比振荡，为探测反常约瑟夫森周期性提供了一条新途径。
 
 ---
 
-### [Single-Crystal Epitaxial $\alpha$-Ta(111) and $\alpha$-Ta(110) Films on c- and a-Plane Sapphire by Sputter Epitaxy](http://arxiv.org/abs/2612.04013v1)
-- **作者:** Nate Price, José Gutiérrez-Londoño, Carlos A. Corona-García, Rodrigo Ponce-Pérez, Kurt Eyink, Jonathan Guerrero-Sánchez, Joseph P. Corbett
-- **研究目的:** 研究通过超高真空直流磁控溅射外延法在蓝宝石衬底上生长宏观单变体 $\alpha$-Ta 晶体及其原子结构界面的可行性。
-- **主要发现:** 成功在 $\text{Al}\_2\text{O}\_3(0001)$ 上生长了单变体 $\alpha$-Ta(111)，在 $\text{Al}\_2\text{O}\_3(11\bar{2}0)$ 上生长了单变体 $\alpha$-Ta(110)，且无检测到 $\beta$-Ta 相。
+### [Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator](http://arxiv.org/abs/2612.06317v1)
+- **作者:** Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon, Youngseok Kim, Moon Jip Park
+- **研究目的:** 在超导量子处理器上实现 Hubbard-Holstein 模型，以直接观测电子-声子纠缠及由其引发的极化子量子芝诺效应。
+- **主要发现:** 观测到了由声子云纠缠触发的电子强迁移率抑制现象，并通过电路中间电路测量验证了量子擦除对电子迁移率的恢复作用。
 
 ---
 
-### [Terahertz second harmonic generation by transient thermoelectric currents in centrosymmetric Cd$\_3$As$\_2$](http://arxiv.org/abs/2612.04011v1)
-- **作者:** Semyon Germanskiy, Chris Reinhoffer, Sergey Kovalev, Jan-Christoph Deinert, Nilesh Awari, Min Chen, Igor Ilyakov, Thales V. A. G. de Oliveira, Alexey Ponomaryov, Yunkun Yang, Faxian Xiu, Changqing Zhu, Patrick Pilch, Anneke Reinold, Evgeny A. Mashkovich, Paul H. M. van Loosdrecht
-- **研究目的:** 通过在中心对称的 $\text{Cd}\_3\text{As}\_2$ 薄膜中引入厚度梯度破坏对称性，实验演示太赫兹范围内的光学二次谐波产生。
-- **主要发现:** 观测到的太赫兹二次谐波信号源于厚度变化诱导的热电 Seebeck 效应，且外加磁场中的横向 Nernst 效应也对二次谐波响应做出了显著贡献。
+### [Quantum Geometric Bounds in Topological Matter from Calibrated Geometry](http://arxiv.org/abs/2612.06307v1)
+- **作者:** Giandomenico Palumbo
+- **研究目的:** 探索如何利用校准几何（calibrated geometry）框架来建立拓扑物质中布洛赫能带量子度规的几何界限。
+- **主要发现:** 证明了狄克西-杜阿迪（Dixmier-Douady）不变量约束了三维手性系统的量子体积，并在四维情况下推导出了关于实的秩四布洛赫丛量子体积的最优联合界限。
 
 ---
 
-### [Differentiable Variational Projector Quantum Monte Carlo: Accurate Simulation of the Hubbard Model](http://arxiv.org/abs/2612.03996v1)
-- **作者:** Shao-Hang Shi, Cong Zhang, Xiaodong Wang, Shi-Xin Zhang, Zi-Xiang Li
-- **研究目的:** 引入变分投影量子蒙特卡罗（VPQMC）这一可微分框架，用以对二维 Hubbard 模型进行精确模拟。
-- **主要发现:** VPQMC 通过自动微分直接最小化虚时投影能量，确认了 $t'=0$ 处 $1/8$ 掺杂二维 Hubbard 模型中鲁棒的填充条纹，并提供了当前最先进的基态能量。
+### [Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling](http://arxiv.org/abs/2612.06277v1)
+- **作者:** Habitamu Y. Walelign, Lokendra S. Dhami, John M. Nichol
+- **研究目的:** 引入一种原位方法，通过测量在不同栅极偏压下冷却后的量子阱开启电压位移，来测定 $\mathrm{Si/SiGe}$ 自旋量子比特结构中的能量依赖界面陷阱密度。
+- **主要发现:** 该协议通过模拟和测量 $\mathrm{Si/SiGe}$ 场效应晶体管在退火前后的界面缺陷密度差得到了验证。
 
 ---
 
-### [Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function](http://arxiv.org/abs/2612.03934v1)
-- **作者:** Preeti Sharma, Tomas Rauch, Silvana Botti
-- **研究目的:** 使用密度泛函理论研究具有空位和三聚体重建模型的 Cu 终止和 I 终止的 $\text{CuI (111)}$ 极性表面的原子与电子结构。
-- **主要发现:** 发现富铜极限下的空位重建表面是半导体且无能隙态，而 I 三聚体重建则引入了局部化的带隙中表面态，从而在不同生长条件下决定了功函数和性能。
+### [Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids](http://arxiv.org/abs/2612.06242v1)
+- **作者:** Shanshan Wang, Junjie Zhou, Menglin Huang, Shiyou Chen
+- **研究目的:** 阐明布里渊区（BZ）采样对固体中缺陷势能面（PESs）产生影响的电子学机制。
+- **主要发现:** 识别出两种机制：一是缺陷与导带态耦合导致缺陷态离散并继承导带色散，使 $\Gamma$ 点采样低估 PES 梯度；二是弱耦合下缺陷能级在不同 $k$ 点交越引起电子占据变化。
 
 ---
 
-### [Role of substrate thermal dissipation in spin-orbit torque-driven skyrmion dynamics](http://arxiv.org/abs/2612.03933v1)
-- **作者:** W. Bouckaert, J. J. Chilinquinga-Jacome, Y. Sassi, S. Collin, F. Godel, V. Cros, N. Reyren
-- **研究目的:** 研究衬底介导的热耗散在由纳米秒电流脉冲驱动的自旋轨道力矩斯格明子动力学中所起的作用。
-- **主要发现:** 证明了热耗散强烈影响最大可持续电流，并且高电阻率硅衬底能够显著提高全局核化发生前的临界电流密度。
+### [General theory and precision limits of quasi-Hermitian quantum sensors](http://arxiv.org/abs/2612.06216v1)
+- **作者:** Aritra Ghosh
+- **研究目的:** 建立拟厄米量子传感器的通用理论，并研究其在估计未知参数时的精度极限。
+- **主要发现:** 证明了与给定拟厄米哈密顿量兼容的实验室实现可能因对参数响应不同而有不同的估计精度，且其能量谱对参数的敏感性设定了优化量子费雪信息的下界。
 
 ---
 
-### [Diagrammatic quasi-Monte Carlo study of a one-dimensional strongly interacting Fermi gas at finite temperatures](http://arxiv.org/abs/2612.03874v1)
-- **作者:** Hiroyuki Tajima
-- **研究目的:** 理论研究一维吸引 Fermi 气在有限温度下的状态方程，使用随机化图解准蒙特卡罗方法。
-- **主要发现:** 评估了最高至第四阶的自能修正，发现对于弱吸引相互作用，高阶修正能给出数值稳定的密度状态方程，且非自洽 $T$ 矩阵近似与晶格量子蒙特卡罗结果高度吻合。
+### [Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids](http://arxiv.org/abs/2612.06216v1)
+- **作者:** Hongrui Zhang, Emilio Artacho
+- **研究目的:** 引入一种基于实时含时密度泛函理论的第一性原理方法，研究高能离子在晶体通道中传输时的电子能量损失涨落及其轨迹依赖性。
+- **主要发现:** 发现氦离子在硅单晶中产生的轨迹诱导能损离散随速度增加而增加，且能量损失方差随材料厚度呈现非线性增长，主要由早期与后期能损之间的协方差主导。
 
 ---
 
-### [Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors](http://arxiv.org/abs/2612.03865v1)
-- **作者:** Thi Ngoc Huyen Vu
-- **研究目的:** 识别并命名 sp 键合半导体缺陷中非辐射载流子捕获的一维构型坐标图（CCDs）中的四种电子交叉现象。
-- **主要发现:** 通过追踪 Kohn-Sham 能级、轨道和自旋密度，发现在势能面交叉点附近电子状态会发生特定类型的电子交叉，为捕获计算提供了基础理解。
+### [Differentiable 3D Quantum Transport Beyond Potentials](http://arxiv.org/abs/2612.06186v1)
+- **作者:** Eshwar R A, Shreyus Goutham Kumar
+- **研究目的:** 开发一个三维有限体积非平衡格林函数（NEGF）求解器，实现传输特性对材料和几何设计变量（如有效质量场、晶胞宽度等）的精确微分。
+- **主要发现:** 递归伴随方法比自动微分节省了 16 倍的内存，且在纳米线谐振隧穿优化中，优化界面位置的表现全面优于单纯的成分优化。
 
 ---
 
-### [MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors](http://arxiv.org/abs/2612.03837v1)
-- **作者:** Pavel Maslov, Mikhail Logunov, Alexander Shapeev, Nikita Orekhov
-- **研究目的:** 开发面向 LAMMPS 和 MLIP-3 的矩量张量势（MTP）评估和训练的 CUDA 实现（MTP-GPU），以加速大规模分子动力学模拟。
-- **主要发现:** MTP-GPU 相比传统方法实现了显著的加速，在 H200 GPU 上对 1000 原子系统运行速度极快，同时在单精度模式下展现出进一步的性能提升和损失梯度计算优化。
+### [Amplifying propagating magnons with inverted magnetization](http://arxiv.org/abs/2612.06176v1)
+- **作者:** Sanchar Sharma, Artim L. Bassant, Rembert A. Duine
+- **研究目的:** 提出利用由自旋流稳定、磁化强度反向平行的反转纳米磁体来放大波导中传播的磁振子。
+- **主要发现:** 磁振子与负能量反磁振子的耦合实现了磁振子的放大，在室温典型参数下增益可达数千，并在探测器噪声高于 $\sim 5000$ 个磁振子时改善了信噪比。
 
 ---
 
-### [QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions](http://arxiv.org/abs/2612.03802v1)
-- **作者:** Yuya O. Nakagawa, Soichiro Nishio, Wataru Mizukami
-- **研究目的:** 提出 QSCI 种子的密度矩阵重整化群（DMRG）方法，将量子选择构型相互作用（QSCI）波函数与随机矩阵乘积态的叠加作为 DMRG 的初始态。
-- **主要发现:** 证明了该方法可以通过避免自旋污染来改善收敛性，并能够实现比仅基于轨道占有数的初始态稍低的变分能量。
+### [Experimentally Determined Anisotropic and Temperature-Dependent Electron-Phonon Coupling in the Weyl Semimenal WTe$\_2$](http://arxiv.org/abs/2612.06166v1)
+- **作者:** Jinghang Dai, Han Huang, Gustavo Alvarez, Joyce Christiansen-Salameh, Danrui Ni, Ahmet Alatas, Mario Medina, Carla Slebodnick, Robert J. Cava, Zhiting Tian
+- **研究目的:** 结合非弹性 X 射线散射实验与第一性原理计算，测定外尔半金属 $T\_d$-$\mathrm{WTe\_2}$ 中声子模式分辨的电子-声子耦合（EPC）。
+- **主要发现:** 发现 EPC 矩阵元素具有强烈的方向各向异性和温度依赖性，这归因于 160K 附近的温度诱导栗资茨（Lifshitz）相变引起的费米面拓扑结构改变。
 
 ---
 
-### [Effective Gate Voltage as a Framework for Modeling Transient Charge Transport in Electrolyte-Gated Transistors](http://arxiv.org/abs/2612.03772v1)
-- **作者:** Keli Fabiana Seidel, Jéssica Nayara Patrzyk, Wesley Astudillo de Oliveira, José Pedro Mansueto Serbena
-- **研究目的:** 引入一个有效栅压（$V\_{G,\text{eff}}$）作为现象学量，用以描述电解质门控晶体管（EGTs）中的瞬态电荷传输与离子动力学耦合。
-- **主要发现:** 通过整合单或双指数弛豫时间的 $V\_{G,\text{eff}}$ 能够成功复现瞬态波形、输出特性以及转移滞后，为 EGT 的运行机制提供了统一的物理解释。
+### [Twist-Chirality Correspondence in Homobilayers: Reversal of Radial Edelstein Effect and Altermagnetic Spin Splitting](http://arxiv.org/abs/2612.06160v1)
+- **作者:** Weiyi Pan, Jaroslav Fabian
+- **研究目的:** 确立同质双层结构中相反转角何时产生结构对映体，以及这种关系如何强制自旋相关可观察量发生符号改变。
+- **主要发现:** 证明了对于具有特定对称性的同质双层，对映体关系强制纯径向埃德尔斯坦（Edelstein）响应和交变磁性（altermagnetic）自旋劈裂发生符号反转，并在 $\mathrm{2H-MoTe\_2}$ 和 $\mathrm{2H-VSe\_2}$ 等材料中得到验证。
 
 ---
 
-### [Revisiting BPO$\_3$F$\_2$: A New Ground-State Structure and Its Nonlinear Optical Properties](http://arxiv.org/abs/2612.03701v1)
-- **作者:** Polina Yu. Cherezova, Dmitry V. Rybkovskiy, Artem R. Oganov
-- **研究目的:** 结合演化晶体结构搜索与第一性原理计算重新确定深紫外非线性光学材料 $\text{BPO}\_3\text{F}\_2$ 的基态结构。
-- **主要发现:** 发现了一种属于 $Cc$ 空间群的新型非中心对称单斜晶系多形体，它位于热力学凸包上，带隙达 $9.18\text{ eV}$，其性质纠正了先前理性设计的局限。
+### [Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism](http://arxiv.org/abs/2612.06080v1)
+- **作者:** Wei Tu, Richang Huang, Ziye Zhu, Xunkai Duan, Yongliang Hu, Xianzhang Chen, Wei Qin, Zhenyu Zhang, Tong Zhou
+- **研究目的:** 揭示磁晶对称性如何提供一条通过电场控制自旋劈裂来实现马约拉纳零模（MZMs）电学操控的新途径。
+- **主要发现:** 证明了电场可将自旋简并的反铁磁体转变为交变磁体，从而在无需外加塞曼场的情况下实现拓扑相变，并为 MZMs 在二维网络中的融合与编织提供了电学控制协议。
 
 ---
 
-### [Simulating Electron Energy-Loss Spectroscopy and Cathodoluminescence for Particles on a Semi-Infinite Substrate Using the Discrete Dipole Approximation](http://arxiv.org/abs/2612.03682v1)
-- **作者:** Alexander A. Kichigin, Maxim A. Yurkin, Mingjian Wu, Yi Wang, Xingchen Ye, Benjamin Apeleo Zubiri, Erdmann Spiecker
-- **研究目的:** 将离散偶极近似（DDA）方法扩展至半无限平面衬底上的颗粒，以模拟电子能量损失谱（EELS）和阴极发光（CL）。
-- **主要发现:** 通过完整的界面格林张量解析考虑衬底效应，并在开源代码 ADDA 中实现，成功定量复现了多种支撑体系的实验 EELS 和 CL 映射结果。
+### [Efficient Simulation of Texture Evolution using Optimal Sampling](http://arxiv.org/abs/2612.06075v1)
+- **作者:** Ralf Hielscher, Erik Wünsche
+- **研究目的:** 基于描述取向分布函数（ODF）演化的输运方程，提出并比较两种高效模拟塑性变形中织构演化的数值方法。
+- **主要发现:** 提出了通过最小化 $L^2$-差异来优化粒子采样的方法，发现在达到相同精度时，优化采样所需的取向数量比随机采样少约十倍。
 
 ---
 
-### [Stacking disorder and photoluminescence quenching in the two-dimensional hybrid perovskite (PEA)$\_2$PbI$\_4$ under pressure](http://arxiv.org/abs/2612.03662v1)
-- **作者:** V. Balédent, N. S. Dhami, M. Verseils, J. -B. Brubach, A. Celeste, G. Trippé-Allard, E. Deleporte, P. Perrin, O. Plantevin
-- **研究目的:** 在高达 $10\text{ GPa}$ 的压力下对二维杂化钙钛矿 $(\text{PEA})\_2\text{PbI}\_4$ 进行单晶 X 射线衍射、光致发光（PL）和远红外反射率测量。
-- **主要发现:** 观察到 6 至 7 GPa 之间的晶格收缩、自由激子 PL 的强烈淬灭以及沿 $c$ 轴堆垛顺序的崩溃，这被认为是自由激子 PL 淬灭的最可能原因。
+### [Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists](http://arxiv.org/abs/2612.06060v1)
+- **作者:** Shengbo You, Jonas Metz, Johannes Boehmer, Mingjian Wu, Johannes Will, Jan Vollhüter, Steffen Neumeier, Pei-Chun Liao, Julien Bachmann, Erdmann Spiecker, Philipp M. Pelz
+- **研究目的:** 开发一种基于方位角谐波相关性的谐波匹配器，用于对 4D-STEM 衍射图样进行高效的自动化晶体取向标定。
+- **主要发现:** 该方法在单晶和重叠晶粒的标定中表现出极高的可靠性和更少的杂散取向，单 GPU 处理速度高达每秒 $2.4 \times 10^5$ 个图样，并能有效解析复合材料的晶格旋转。
+### [The impact of the $SO(5)/SO(2)$ Stiefel sigma model on Zhang's unified model](http://arxiv.org/abs/2612.06051v1)
+- **作者:** A. M. Gavrilik, Yu. Yu. Lunha, A. V. Nazarenko
+- **研究目的:** 研究基于实Stiefel流形 $SO(5)/SO(2)$ 的非线性西格玛模型（NLSM）与张首晟统一超导和反铁磁模型的共同点与区别，特别是关注其四临界行为及电子-空穴不对称性。
+- **主要发现:** 该模型自然且明确地展现出了四临界行为及两相共存现象，且其载流子电荷符号正确，天然具备高$T\_c$超导所需的电子-空穴不对称性。
+
+---
+
+### [Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi](http://arxiv.org/abs/2612.06024v1)
+- **作者:** Manikantha Panda, Prabuddha Kant Mishra, Sonali S. Pradhan, Haribrahma Singh, Rie Y. Umetsu, Ashok Kumar Ganguli, V. Kanchana, Tapas Paramanik
+- **研究目的:** 探究极性四方晶系反铁磁材料 $\mathrm{GdGaSi}$ 中的电子结构、磁输运性质以及内禀自旋霍尔效应。
+- **主要发现:** 证明了 $\mathrm{GdGaSi}$ 是一种具有动量依赖自旋分裂、多重外尔点及巨大内禀自旋霍尔电导率的反铁磁外尔材料。
+
+---
+
+### [BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations](http://arxiv.org/abs/2612.06019v1)
+- **作者:** Andres F. Gomez-Bastidas, Peter Blaha, Oleg Rubel
+- **研究目的:** 开发一个开源后处理代码 BerryCPT，用于直接从第一性原理计算中高效计算布洛ch态的能带和 $k$ 解析的贝里曲率（BC）以及轨道角动量（OAM）。
+- **主要发现:** 该程序无需构建Wannier函数，便能准确重现多种拓扑材料与手性半金属中的贝里曲率和轨道角动量特征，并量化了两者的差异及局限性。
+
+---
+
+### [Altermagnetically ordered vortex cores in superconductors](http://arxiv.org/abs/2612.05998v1)
+- **作者:** Madhuparna Karmakar
+- **研究目的:** 研究交变磁性（altermagnetic）超导体涡旋核心处的自洽磁性有序状态及其相图。
+- **主要发现:** 揭示了超导体涡旋核心处会成核产生伊辛样奈尔场，且交变磁性梯度耦合会使该奈尔核心变为椭圆形并扩大有序区域。
+
+---
+
+### [Coarsening of Emergent Chiral Order in a Frustrated Triangular-Lattice Magnet](http://arxiv.org/abs/2612.05974v1)
+- **作者:** Chance A. Woodson, Ali Rayat, Vinicius Yu Okubo, Kotaro Shimizu, Hae Yong Kim, Gia-Wei Chern
+- **研究目的:** 研究受挫三角格子磁体中由四自旋交换引起的手性有序态的粗化动力学与畴壁演化规律。
+- **主要发现:** 发现畴壁上尖角密度的幂律衰减解释了手性畴粗化过程中有效增长指数向艾伦-卡恩（Allen-Cahn）值渐近过渡的行为。
+
+---
+
+### [Polaritonic Metasurfaces From Two-Dimensional Semiconductors](http://arxiv.org/abs/2612.05972v1)
+- **作者:** Hiram E. Diaz Berrios, Oriol Rubies-Bigorda, Valentin Walther
+- **研究目的:** 建立空间图形化二维激子材料形成的极化激元超表面的光散射理论，以揭示集体光-物质相互作用和激子受限产生的中介光学响应。
+- **主要发现:** 阐明了由调制引起的散射连接的明暗态之间的法诺（Fano）干涉，并证明图形化能够作为调控集体光学响应和实现大珀塞尔增强的有效手段。
+
+---
+
+### [Modeling and design of rotation sensors based on Sagnac interference in graphene](http://arxiv.org/abs/2612.05943v1)
+- **作者:** Aron W. Cummings, Grzegorz Hader, Zitao Tang, E. H. Yang
+- **研究目的:** 推导电子干涉陀螺仪分辨率极限的通用表达式，并评估基于石墨烯中萨尼亚克（Sagnac）干涉的旋转传感器的性能。
+- **主要发现:** 表明在石墨烯中利用电子干涉来实现陀螺仪应用面临着巨大的材料和工程挑战。
+
+---
+
+### [Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain](http://arxiv.org/abs/2612.05923v1)
+- **作者:** Dunkan Martínez, Alexander López, Rodrigo P. A. Lima, Pedro Orellana, Francisco Domínguez-Adame, Rudolf A. Römer
+- **研究目的:** 在无序的Su-Schrieffer-Heeger链中对比光谱局域化算符（spectral localizer）与卷绕标志（winding marker）这两种实空间拓扑标志的性能。
+- **主要发现:** 两者在清洁极限及跳跃无序下结果一致，但在位无序破坏手性对称性时，光谱局域化算符只有在无序小于局域化能隙时才保持可靠。
+
+---
+
+### [Imaging uphill intervalley exciton scattering in monolayer MoSe2](http://arxiv.org/abs/2612.05923v1)
+- **作者:** Thomas S. Nielsen, Suman Kumar Chakraborty, Zhihao Jiang, Anders S. Mortensen, Gesa-R. Siemann, Jennifer Ridgen, Bruce Weaver, Yu Zhang, Emma Springate, Charlotte E. Sanders, Kenji Watanabe, Takashi Taniguchi, Yong P. Chen, Tony F. Heinz, Søren Ulstrup, Philip Hofmann, Prasana K. Sahoo, Chakradhar Sahoo
+- **研究目的:** 利用微聚焦时间及角分辨光电子能谱成像技术观测单层 $\mathrm{MoSe}\_2$ 中的超快K到Q谷激子散射，探讨其能量上山（uphill）散射动力学。
+- **主要发现:** 实验证实了能量上山激子间谷散射的存在，并揭示了低温下K谷弛豫对激发光强度的依赖性及非线性激子复合的相互作用。
+
+---
+
+### [Dimensional and compositional control of coherent transport in direct-bandgap GeSn](http://arxiv.org/abs/2612.05900v1)
+- **作者:** Prateek Kaul, Jiayuan Zhang, Jingxuan Sun, Jonas Buchhorn, Jan Karthein, Michael Randle, Daan Wielens, Detlev Grützmacher, Chuan Li, Thomas Schäpers, Dan Buca
+- **研究目的:** 研究直接带隙 $\mathrm{GeSn}$ 材料中维数缩放和成分对高迁移率 $\Gamma$ 电子相干输运和量子现象的影响。
+- **主要发现:** 证实了垂直和横向维数缩放能够保持 $\Gamma$ 电子的朗道量子化及相干输运，并阐明了竞争输运通道对量子输运现象可观测性的影响。
+
+---
+
+### [Character of the metamagnetic phase transition of $UTe\_2$ near the critical pressure](http://arxiv.org/abs/2612.05898v1)
+- **作者:** Gicela Saucedo Salas, Corey E. Frank, Sylvia K. Lewin, David Graf, Jared Z. Dans, Johnpierre Paglione, Nicholas P. Butch
+- **研究目的:** 通过角依赖输运测量研究临界压力 $p\_c$ 附近重费米子超导体双碲化铀（$\mathrm{UTe}\_2$）中的超导磁转变（metamagnetic transition）。
+- **主要发现:** 表明b轴场分量是临界压性能量转变的主要驱动力，并在超导态与场极化态之间观测到了明显的相共存。
+
+---
+
+### [Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials](http://arxiv.org/abs/2612.05888v1)
+- **作者:** Harveen Kaur, Edgar Olehnovics, Venkat Kapil, Matteo Salvalaglio
+- **研究目的:** 开发一种结合归一化流（normalizing flows）与微调机器学习原子间势的高效单次计算方法，以精确预测分子晶体的非谐晶格自由能。
+- **主要发现:** 跨X23数据集的计算表明，非谐晶格自由能修正（主要由构型熵贡献主导）与竞争多型体之间的自由能差相当，强调了在预测多型体热力学稳定性时考虑非谐性的必要性。
+
+---
+
+### [Cooling of the nuclear spin system in GaAs/AlGaAs semiconductor quantum dots by low-field optical pumping and adiabatic demagnetization](http://arxiv.org/abs/2612.05884v1)
+- **作者:** V. M. Litvyak, P. S. Bazhin, K. V. Kavokin, M. Morassi, A. Lemaitre, M. Vladimirova
+- **研究目的:** 研究基于纳米孔生长的 $\mathrm{GaAs/AlGaAs}$ 量子点中核自旋系统的动态核极化与自旋温度冷却。
+- **主要发现:** 通过三阶段实验成功将量子点中的核自旋温度降低至 $15\ \mu\mathrm{K}$，并确定了表征核自旋相互作用的局域场及其与体材料的不同关系。
+
+---
+
+### [Seeing through a coupling: solvability and identifiability of multiphysical inverse problems](http://arxiv.org/abs/2612.05883v1)
+- **作者:** Xinran Shi, Juner Zhu
+- **研究目的:** 利用伴随方法（adjoint method）分析多物理场逆问题的数学结构，以揭示耦合关系中的可解性、可辨识性及潜在盲点。
+- **主要发现:** 证明了物理耦合的性质决定了伴随问题的结构，并指出了由应变补偿或测量对称性导致的两种不同物理盲点，同时指出了忽略应力相关通量所带来的反演误差。
+
+---
+
+### [Causal Speed Limit, Self-Coherence and Locking Time of a Polariton Graph Simulator](http://arxiv.org/abs/2612.05863v1)
+- **作者:** D. Aristov, A. Alexandrov, P. G. Lagoudakis
+- **研究目的:** 通过时间分辨干涉测量法在极化激元图模拟器中分离局部凝聚、相位信息弹道传输及集体相位锁定等不同时间尺度。
+- **主要发现:** 测定了模拟器的因果速度极限为 $2.8\ \mu\mathrm{m/ps}$，并证明了包含多达 81 个凝聚体的图级锁定时间在网络增大时不会线性复合且保持在 $150\ \mathrm{ps}$ 以下。
+
+---
+
+### [The role of carbon layer nitriding in interface modification within Cr/C multilayer systems](http://arxiv.org/abs/2612.05839v1)
+- **作者:** A. U. Gaisin, A. S. Konashuk, A. O. Petrova, S. S. Sakhonenkov, R. A. Shaposhnikov, V. N. Polkovnikov, E. O. Filatova
+- **研究目的:** 对比研究磁控溅射法制备的常规 $\mathrm{Cr/C}$ 多层膜与反应沉积氮掺杂碳形成的结构，探讨碳层氮化对界面修饰的作用。
+- **主要发现:** 证实了在碳层中引入氮可防止界面模糊碳化铬的形成，并生成由氮化铬和非晶碳氮化物组成的保护阻挡层，从而有效保持界面的锐利度。
+
+---
+
+### [Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy](http://arxiv.org/abs/2612.05818v1)
+- **作者:** Olle Heinonen, Intuon Chatratin, Sabrine Hachmioune, Timothy J. Klemmer, Aneesh Venugopal, Volker Blum, Xingtao He
+- **研究目的:** 利用第一性原理密度泛函理论研究稀疏极限下点缺陷对 $L1\_0$ 铁铂（$\mathrm{FePt}$）合金的结构、磁矩及磁晶各向异性（MAE）的影响。
+- **主要发现:** 发现间隙轻元素（B, C, N, O）缺陷会通过长程自旋密度微扰显著改变磁晶各向异性，并导致周围铁磁矩轻微倾斜。
+
+---
+
+### [Spontaneous selection of optical-phonon handedness in population-inverted graphene](http://arxiv.org/abs/2612.05809v1)
+- **作者:** Ahmad R. T. Nugraha, S Solihin
+- **研究目的:** 研究在粒子数反转的石墨烯中，由激子放大驱动的光学声子手性（顺时针或逆时针旋转）自发对称性破缺与选择机制。
+- **主要发现:** 发现非线性电子-声子竞争使得线性振动运动变得不稳定，并允许随机涨落自发选择稳定的圆周振动模，从而在狄拉克点处打开能隙。
+
+---
+
+### [Thermal phases distinguished by information composition](http://arxiv.org/abs/2612.05798v1)
+- **作者:** Weiguang Cao, Zhi-Feng Zhang, Haruki Watanabe
+- **研究目的:** 探索利用热构型中保留的非局域信息的空间组合方式（而非传统自发对称性破缺）来区分热力学平衡相。
+- **主要发现:** 通过研究三维四态链环模型，证明了即使两个热相共享相同数量的非局域信息，其信息在空间中的组分方式依然可以完全不同，从而确立了新的热相分类依据。
+
+---
+
+### [Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model](http://arxiv.org/abs/2612.05797v1)
+- **作者:** Tokiro Numasawa, Keita Tsuji, Masataka Watanabe
+- **研究目的:** 在可解格点模型中研究费米子波包从Maldacena-Ludwig边界反射的行为及其手性三分性（chiral triality）。
+- **主要发现:** 通过构造实现手性三分性的非可逆格点算符，推导并验证了强耦合极限下的Maldacena-Ludwig边界条件及其实时散射过程中的分数电荷转移。
+
+---
+
+### [Spin-orbit coupling from Gaussian pseudopotentials for bulk crystals, topological surfaces and moiré superlattices](http://arxiv.org/abs/2612.05795v1)
+- **作者:** Bibek Samal, Jan Wilhelm
+- **研究目的:** 在 $\mathrm{CP2K}$ 程序中实现基于 Hartwigsen-Goedecker-Hutter（HGH）高斯赝势的微扰自旋轨道耦合（SOC），以实现对复杂大分子和莫尔超晶格的高效计算。
+- **主要发现:** 通过对多种体材料、拓扑表面（$\mathrm{Bi}\_2\mathrm{Te}\_3$）和转角莫尔超晶格（$\mathrm{MoTe}\_2$）的基准测试，证实了该方法能以极高计算效率精准再现SOC引起的能带分裂和狄拉克表面态。
+
+---
+
+### [Unconventional Thermoelectricity from Dynamical Electron-Phonon Coupling](http://arxiv.org/abs/2612.05762v1)
+- **作者:** David J. Abramovitch, Jennifer Coulter, Andrew J. Millis
+- **研究目的:** 开发一种超胞有限差分方法，在动力学平均场理论内计算关联重整化的电子-声子耦合，并探讨其对热电性质的影响。
+- **主要发现:** 发现电子关联引入了强烈的频率依赖性电子-声子耦合，导致塞贝克系数出现异常的符号和温度依赖性，这与空穴掺杂铜氧化物的观测行为相符。
+
+---
+
+### [3D Printing of Crystalline Silicon Nanostructures](http://arxiv.org/abs/2612.05706v1)
+- **作者:** M. G. Mikulicz, E. Semenova
+- **研究目的:** 开发一种能够在所有空间维度上实现纳米级光场调控的结晶硅三维微纳加工与打印技术。
+- **主要发现:** 结合电子束平版印刷与转移打印技术成功制备了特征尺寸达 $20\ \mathrm{nm}$ 的三维结晶硅光子晶体、超透镜及校准结构，显著增强了偏振转换效率。
+
+---
+
+### [Neural Quantum States for Strongly Correlated Systems](http://arxiv.org/abs/2612.05679v1)
+- **作者:** Annabelle Bohrdt
+- **研究目的:** 提供一份关于神经量子态（Neural Quantum States）的入门讲义，重点介绍其作为强关联量子系统变分表示的应用与优化原理。
+- **主要发现:** 系统梳理了常见神经网络架构、费米子构造及训练优化方法，为理解多体量子态的可表征性与物理直觉奠定了基础。
+
+---
+
+### [Electric-field control of terahertz ferrons in NbOI$\_2$ through a borrowed dipole](http://arxiv.org/abs/2612.05674v1)
+- **作者:** J. W. González, A. M. León
+- **研究目的:** 利用第一性原理电场计算研究铁电材料 $\mathrm{NbOI}\_2$ 中极化波量子（ferrons）的激发电偶极子及其外场调控机制。
+- **主要发现:** 揭示了 $\mathrm{NbOI}\_2$ 中的铁电子通过与刚性 $\mathrm{Nb-O}$ 伸缩坐标的非谐耦合来“借用”电偶极子，并通过外加电场实现了对太赫兹反射率的有效调控。
+### [Gapless helical edge states without symmetry protection in acoustic metamaterials](http://arxiv.org/abs/2612.05660v1)
+- **作者:** Chunbo Hua, Yejian Hu, Zhenhang Pu, Ziyi Zhang, Xiangru Chen, Jiuyang Lu, Weiyin Deng, Manzhu Ke, Zhengyou Liu
+- **研究目的:** 旨在提出一种无需反铁磁序或对称性约束的新机制，在拓扑声学超材料中实现无能隙螺旋边缘态。
+- **主要发现:** 通过在声学超材料中设计非阿贝尔规范场，成功观测到了体自旋极化能谷、无能隙螺旋边缘态及其对微扰的鲁棒性，从而摆脱了对对称性的依赖。
+
+---
+
+### [Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite](http://arxiv.org/abs/2612.05652v1)
+- **作者:** Yongbo Fan, Wanbo Qu, Ke Xu, Xiyang Wang, Jie Dai, Yao Su, Yuxin Jia, Lin Lei, Shuwen Zhu, Luwei Peng, Yuxuan Yang, Saiwei Luan, Yang Zhang, Lei Zhang, Shuhui Yu, Molly Meng-Jung Li, Weijia Wang, Huiqing Fan, Haijun Wu, Houbing Huang, Haitao Huang
+- **研究目的:** 利用多极序工程开发一种工业上可扩展的无铅钙钛矿材料，以解决高性能电容器中的环境和供应链挑战。
+- **主要发现:** 该材料实现了接近理想的储能效率 ($\eta \sim 95\%$) 和高能量密度 ($12 \text{ J cm}^{-3}$)，并通过亚埃级电子态优化和原子到电子层面的层级控制赋予其超快场响应和热稳定性。
+
+---
+
+### [Exact residual entropy of the monotile artificial spin ice and the sign of Pauling's error](http://arxiv.org/abs/2612.06383v1)
+- **作者:** Josep Batle
+- **研究目的:** 精确计算非周期单片（monotile）人工自旋冰的剩余熵，并探讨鲍林（Pauling）估算误差的符号及大小。
+- **主要发现:** 通过将基态映射到零温 Ising 反铁磁体并利用 Kac-Ward 行列式精确求解，得出体熵为 $0.06260(1)\,k\_B$ 每磁矩，发现鲍林估计值偏高约 1.2% 且误差符号与水冰相反。
+
+---
+
+### [Tunable Ferroelectric Properties in Ruddlesden-Popper BuA2FAn-1PbnBr3n+1 Halide Perovskite Thin Films for Next-Generation Piezoelectric Energy Harvesting Devices](http://arxiv.org/abs/2612.05615v1)
+- **作者:** Raja Sekhar Muddam, Qingping Wang, Tom Greig, Julia L. Payne, Steve Beeby, Matthew S. Dyer, Chris Bowen, Lethy Krishnan Jagadamma
+- **研究目的:** 系统研究二维 Ruddlesden-Popper 卤化物钙钛矿薄膜的结构-性质-功能关系，以评估其在压电能量收集方面的潜力。
+- **主要发现:** 其中 $n = 2$ 的相表现出优异的压电、铁电和光致压电能量收集性能，具有高达 $70.7 \text{ pm/V}$ 的压电系数和 $0.1 \text{ nC cm}^{-2}\text{ K}^{-1}$ 的热释电系数。
+
+---
+
+### [Magnetic and Electronic Properties of ferromagnetic C15 Laves phases SmX$\_{2}$ (X = Rh, Ir) with a Pyrochlore Lattice](http://arxiv.org/abs/2612.05611v1)
+- **作者:** Pavan Kumar Meena, Michał J. Winiarski, Marcin Łapiński, Andrzej P. Kądzielawa, Robert J. Cava, Bartlomiej Wiendlocha, Tomasz Klimczuk
+- **研究目的:** 综合实验和第一性原理研究具有烧绿石晶格结构的 C15 Laves 相化合物 $\text{SmRh}\_2$ 和 $\text{SmIr}\_2$ 的磁学和电子性质。
+- **主要发现:** 这两种化合物均表现出体铁磁序，居里温度分别为 $21.3\text{ K}$ 和 $36.5\text{ K}$，且密度泛函理论计算（$\text{GGA}+U$）准确重现了其电子结构和磁矩。
+
+---
+
+### [Longitudinal and transverse excitations of the triangular-lattice Heisenberg antiferromagnet from the quantum to the semiclassical limit](http://arxiv.org/abs/2612.05604v1)
+- **作者:** I. L. Pomponio, C. J. Gazza, E. A. Ghioldi, A. E. Trumper, L. O. Manuel
+- **研究目的:** 在 $1/\mathcal{N}$ 修正的施温格玻色子理论框架下，分析三角格子海森堡反铁磁体动力学结构因子随自旋 $S$ 的演化规律。
+- **主要发现:** 纵向通道揭示了随自旋增大而逐渐受到抑制的自旋子连续谱部分，而横向通道中的束缚态则收敛于半经典磁振子，成功拟合了各向同性 $S=5/2$ 化合物的磁激发谱。
+
+---
+
+### [Stabilizer tensor networks: advantages and limitations](http://arxiv.org/abs/2612.05603v1)
+- **作者:** Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu
+- **研究目的:** 引入非稳定子纠缠宽度（NsEW），建立用于表征稳定子张量网络（STNs）最优键维数的系统理论。
+- **主要发现:** 证明了 CAMPS 在量子低密度奇偶校验码和二维临界 Wen-plaquette 基态中可实现多项式键维数，而随机 Clifford+$T$ 电路等则需要指数级键维数，明确了 STN 的能力与局限。
+
+---
+
+### [Interface Engineering Enhances Thermal Cycling Stability of Triple-Cation Perovskite Solar Cells under Low-Earth-Orbit Conditions](http://arxiv.org/abs/2612.05596v1)
+- **作者:** Sahil Verma, Lethy Krishnan Jagadamma
+- **研究目的:** 研究基于溶剂修饰的传输层界面工程对三阳离子钙钛矿太阳能电池在模拟低地球轨道（LEO）极端环境下的光伏性能和热循环稳定性的影响。
+- **主要发现:** 优化后的埋底界面工程显著增强了原位热循环韧性，将效率的温度系数从 $-0.4\%/\text{}^\circ\text{C}$ 降至 $-0.06\%/\text{}^\circ\text{C}$，并实现了约 $85\%$ 的良好性能恢复。
+
+---
+
+### [Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms](http://arxiv.org/abs/2612.05566v1)
+- **作者:** Nancy Semwal, Utkarsh Bhardwaj, Manoj Warrier
+- **研究目的:** 旨在通过对通用机器学习原子间势（MLIPs）进行微调，以较低的计算成本准确预测金属有机框架（MOFs）中的气体吸附性质。
+- **主要发现:** 对预训练模型 $\text{UMA-S}$ 和 $\text{UMA-M}$ 的微调显著降低了相互作用能和吸附质力的误差，改善了 $\text{CO}\_2$ 在 $\text{Mg-MOF-74}$ 中吸附量和吸附热与实验结果的一致性。
 
 ---
 
